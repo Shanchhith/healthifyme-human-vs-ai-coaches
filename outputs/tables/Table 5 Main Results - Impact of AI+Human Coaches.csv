@@ -1,0 +1,12 @@
+row_label,Weight Loss (Kgs),Weight Loss Fraction,Weight Loss Goal (Kgs),Weight Loss Goal Fraction,Weekly No. of Food Logs,Weekly No. of Weight Logs
+AI + Human Coaches,"0.867*
+(0.466)","0.011*
+(0.006)","0.867*
+(0.466)","0.078*
+(0.046)","13.297***
+(3.554)","0.027
+(0.092)"
+Baseline (Mean),0.288,0.003,0.288,-0.005,22.972,0.483
+Observations,227,227,227,227,227,227
+R-squared Adj.,0.133,0.141,0.133,0.125,0.221,0.178
+Time Fixed Effects,Yes,Yes,Yes,Yes,Yes,Yes

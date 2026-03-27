@@ -1,0 +1,52 @@
+exhibit_id,exhibit_type,number,caption,page,paper_section,appendix_section,is_appendix,source_candidate,status,notes
+Table 1,table,1,Variable Description,11,Main Paper,,false,Not yet mapped,missing,Paper exhibit inventory only
+Figure 1,figure,1,Propensity Scores Before Matching,13,Main Paper,,false,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Figure 2,figure,2,Propensity Scores After Matching,14,Main Paper,,false,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Table 2,table,2,Comparison of Variables During Free Journey for Treatment (AI+Human) and Control (AI) Users,15,Main Paper,,false,"regression.py; replication_package_healthifyme.ipynb; final replication folder step02",mapped,After-matching comparison table
+Table 3,table,3,Descriptive statistics for AI-only plan users,18,Main Paper,,false,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table 4,table,4,Descriptive statistics for AI+Human plan users,18,Main Paper,,false,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table 5,table,5,Main Results - Impact of AI+Human Coaches,24,Main Paper,,false,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table 6,table,6,Summary Statistics for the Different Sub-Samples of the Data,30,Main Paper,,false,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table 7,table,7,Regression results for Weight Loss (Dependent Variable) at a Fixed Time Duration,32,Main Paper,,false,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Figure A.1,figure,A.1,FREE Plan app screen,43,Appendix,A.1, true,Manual asset needed,missing,Static app screen
+Figure A.2,figure,A.2,Smart Plan app screen,44,Appendix,A.1, true,Manual asset needed,missing,Static app screen
+Figure A.3,figure,A.3,Coach Plan app screen,45,Appendix,A.1, true,Manual asset needed,missing,Static app screen
+Table A.1,table,A.1,Importance of variables in Random Forest Classifier,46,Appendix,A.2, true,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table A.2,table,A.2,Comparison of Alternative Classification Approaches,47,Appendix,A.2, true,Not yet mapped,missing,Paper has this table but current code does not export it
+Figure A.4,figure,A.4,Distribution Matched and Unmatched Sample,48,Appendix,A.3, true,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Figure A.5,figure,A.5,Distribution Before (upper panel) and After (lower panel) Matching (A),49,Appendix,A.4, true,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Figure A.6,figure,A.6,Distribution Before (upper panel) and After (lower panel) Matching (B),49,Appendix,A.4, true,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Figure A.7,figure,A.7,Distribution Before (upper panel) and After (lower panel) Matching (C),50,Appendix,A.4, true,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Figure A.8,figure,A.8,Distribution Before (upper panel) and After (lower panel) Matching (D),50,Appendix,A.4, true,"replication_package_healthifyme.ipynb",partial,Figure title appears in current notebook
+Figure A.9,figure,A.9,Distribution Before (upper panel) and After (lower panel) Matching (D),50,Appendix,A.4, true,Not yet mapped,missing,Paper caption repeats D
+Table A.3,table,A.3,Kolmogorov-Smirnov Test Results - Before and After Matching,51,Appendix,A.4, true,"final replication folder step02; regression.py label mismatch",mapped,"Current code produces this content, but regression.py labels it as Table A.2"
+Table A.4,table,A.4,Rosenbaum Sensitivity Test for Hodges-Lehmann Point Estimate,52,Appendix,A.5, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.5,table,A.5,Comparison of Variables for Treatment (AI+Human Coach) and Control (AI) Users (Before Matching),53,Appendix,A.6, true,"final replication folder step02; regression.py label mismatch",mapped,"Current code produces this content, but regression.py labels it as Table A.4"
+Figure A.10,figure,A.10,Histogram of Weight Loss (1st-99th Percentile Winsorized),54,Appendix,A.6, true,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table A.6,table,A.6,Weight Loss Papers,55,Appendix,A.7, true,Manual/static table needed,missing,Literature review table
+Table A.7,table,A.7,Weight Loss Papers (Continued ..),56,Appendix,A.7, true,Manual/static table needed,missing,Literature review table continuation
+Table A.8,table,A.8,Weight Loss Papers (Continued..),57,Appendix,A.7, true,Manual/static table needed,missing,Literature review table continuation
+Table A.9,table,A.9,Impact of AI+Human Coaches Based on Gender of Consumers,58,Appendix,A.8, true,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table A.10,table,A.10,Impact of AI+Human Coaches Based on the Age of Consumers,59,Appendix,A.8, true,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table A.11,table,A.11,Impact of AI+Human Coaches on Based on Different BMIs of Consumers,60,Appendix,A.8, true,"regression.py; replication_package_healthifyme.ipynb",mapped,Printed in current regression workflow
+Table A.12,table,A.12,Impact of AI+Human Coaches Based on Start Date of Consumer,61,Appendix,A.8, true,Current numbering mismatch in code,partial,"Paper has this table; current regression numbering shifts after this point"
+Table A.13,table,A.13,Male and Female Consumers - with separate matching for each subsample,63,Appendix,A.9, true,"regression.py labeled A.12; replication_package_healthifyme.ipynb labeled A.12",partial,Code content exists but numbering is off by one
+Table A.14,table,A.14,Younger and Older Consumers - with separate matching for each subsample,64,Appendix,A.9, true,"regression.py labeled A.13; replication_package_healthifyme.ipynb labeled A.13",partial,Code content exists but numbering is off by one
+Table A.15,table,A.15,Consumers with BMI below and above median - with separate matching for each subsample,65,Appendix,A.9, true,"regression.py labeled A.14; replication_package_healthifyme.ipynb labeled A.14",partial,Code content exists but numbering is off by one
+Table A.16,table,A.16,Earlier and Later Subscribers - with separate matching for each subsample,66,Appendix,A.9, true,"regression.py labeled A.15; replication_package_healthifyme.ipynb labeled A.15",partial,Code content exists but numbering is off by one
+Table A.17,table,A.17,Regression results for Weight Loss (Dependent Variable) at a Fixed Time Duration,67,Appendix,A.10, true,Current numbering mismatch in code,partial,Related logic exists but appendix numbering is not aligned in current code
+Table A.18,table,A.18,Comparing Different Matching Procedures,68,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.19,table,A.19,Robustness to Excluding the Control Variables from the Main Specification,68,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.20,table,A.20,Robustness to Including Spell Count Fixed Effects,69,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.21,table,A.21,Joint interaction model (all moderators simultaneously),70,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.22,table,A.22,Analysis for the first spell alone,71,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.23,table,A.23,Analysis with Dependent Variables at the Weekly Level (Normalized to Spell Duration),71,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Table A.24,table,A.24,Results: Alternative method of estimating weight at the end of the time window,72,Appendix,A.11, true,Not yet mapped,missing,Paper exhibit inventory only
+Figure A.11,figure,A.11,Propensity Scores Before Matching,73,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Figure A.12,figure,A.12,Propensity Scores After Matching,73,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Figure A.13,figure,A.13,Distribution of Free vs Paid plans Before (upper panel) and After (lower panel) Matching,74,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Figure A.14,figure,A.14,Distribution of Free vs Paid plans Before (upper panel) and After (lower panel) Matching,74,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Figure A.15,figure,A.15,Distribution of Free vs Paid plans Before (upper panel) and After (lower panel) Matching,75,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Figure A.16,figure,A.16,Distribution of Free vs Paid plan Before (upper panel) and After (lower panel) Matching,75,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Figure A.17,figure,A.17,Distribution of Free vs Paid plan Before (upper panel) and After (lower panel) Matching,76,Appendix,A.12, true,Free-vs-paid figure not yet exported,missing,Free versus paid appendix figure
+Table A.25,table,A.25,Comparison of Free versus Paid Plans,76,Appendix,A.12, true,"prepare_free_dataset.py; regression.py free analysis branch",partial,Free-vs-paid appendix table logic exists but paper-specific export not finalized

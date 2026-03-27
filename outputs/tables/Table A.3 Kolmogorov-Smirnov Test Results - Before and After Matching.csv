@@ -1,0 +1,12 @@
+Variable,KS Before,p-value Before,KS After,p-value After
+age,0.0709,0.8282,0.0742,0.8796
+height,0.0664,0.8795,0.0601,0.9731
+weight,0.0719,0.8158,0.0682,0.927
+gender,0.0178,1.0,0.0495,0.9969
+bmi,0.0552,0.9686,0.1019,0.5451
+avg_spells,0.1614,0.0403,0.1091,0.4677
+avg_weights,0.1627,0.038,0.1278,0.278
+months,0.05,0.9882,0.0438,0.9995
+avg_food_logs_per_day,0.0,1.0,0.0,1.0
+avg_food_calories_per_day,0.0,1.0,0.0,1.0
+pscore,1.0,0.0,1.0,0.0

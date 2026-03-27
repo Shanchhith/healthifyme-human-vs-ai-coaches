@@ -1,0 +1,14 @@
+Variable,Control N,Treatment N,Control Mean,Treatment Mean,p-value
+age,114,197,32.711,33.218,0.59
+height,114,197,1.653,1.656,0.8347
+weight,114,197,79.176,79.081,0.9544
+gender,114,197,0.596,0.579,0.7594
+bmi,114,197,28.998,29.065,0.8883
+avg_spells,114,197,0.555,0.47,0.2993
+avg_weights,114,197,1.005,0.681,0.0288
+months,114,197,14.93,14.041,0.5981
+avg_goal_achivement,114,197,-7.839,-6.94,0.8984
+avg_goal_loss,114,197,2.718,2.332,0.4683
+avg_actual_loss,114,197,0.026,0.015,0.7739
+avg_food_logs_per_day,114,197,0.0,0.0,
+avg_food_calories_per_day,114,197,0.0,0.0,

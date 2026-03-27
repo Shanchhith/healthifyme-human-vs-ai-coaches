@@ -1,0 +1,23 @@
+panel,row_label,Weight Loss (Kgs),Weight Loss Fraction,Weight Loss Goal (Kgs),Weight Loss Goal Fraction,Weekly No. of Food Logs,Weekly No. of Weight Logs
+BMI Below Median,AI + Human Coaches,"1.357**
+(0.591)","0.015**
+(0.007)","1.357**
+(0.591)","0.094
+(0.057)","21.481***
+(5.393)","0.137
+(0.100)"
+BMI Below Median,Baseline (Mean),1.021,0.014,1.021,0.09,23.484,0.383
+BMI Below Median,Observations,113,113,113,113,113,113
+BMI Below Median,R-squared Adj.,0.158,0.175,0.158,0.118,0.281,0.179
+BMI Below Median,Time Fixed Effects,Yes,Yes,Yes,Yes,Yes,Yes
+BMI Above Median,AI + Human Coaches,"0.470
+(0.771)","0.009
+(0.009)","0.470
+(0.771)","0.062
+(0.077)","6.024
+(4.409)","-0.081
+(0.152)"
+BMI Above Median,Baseline (Mean),-0.499,-0.009,-0.499,-0.107,22.423,0.59
+BMI Above Median,Observations,114,114,114,114,114,114
+BMI Above Median,R-squared Adj.,0.036,0.018,0.036,0.028,0.149,0.17
+BMI Above Median,Time Fixed Effects,Yes,Yes,Yes,Yes,Yes,Yes

@@ -1,0 +1,6 @@
+Variable,Description
+weight_loss,Difference between initial and last observed weight within spell
+weight_loss_fraction,Weight loss divided by initial weight
+weight_loss_goal_fraction,Weight loss divided by target loss
+weekly_food_logs,Average number of food logs per week
+weekly_weight_logs,Average number of weight logs per week

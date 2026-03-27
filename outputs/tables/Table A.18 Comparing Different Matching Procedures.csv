@@ -1,0 +1,9 @@
+Matching Procedure,AI + Human Coach,Baseline (Mean),Observations,R-squared Adj.
+RF + Mahalanobis (score + start date),"0.867*
+(0.466)",0.288,227,0.133
+RF + nearest neighbor (score only),"0.886*
+(0.466)",0.288,227,0.137
+Logit + nearest neighbor (score only),"0.748
+(0.519)",0.288,230,0.145
+Logit + nearest neighbor (score + start date),"0.963*
+(0.520)",0.288,228,0.135

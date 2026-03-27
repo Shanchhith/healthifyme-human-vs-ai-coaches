@@ -1,0 +1,1001 @@
+owner_id,is_deleted,energy,name,id,foodgroup_id,foodtype,foodcategory,updated_at,entrydate,status
+8fdcb55e965512dc1dde2ff4226ab7e8,f,130.0,"Pasta, homemade, made with egg, cooked",7488,20.0,F,I,2017-10-12 08:40:24,2012-07-20 03:11:44,f
+,f,77.4069883527454,Butter Beans Curry,12667,,F,R,2019-02-15 14:40:02,2014-09-06 16:32:46,t
+,f,137.591697071124,Dry fish Sabzi with Brinjal and Potato,23161,,,R,2019-01-30 21:59:37,2016-12-06 07:37:36,t
+,f,171.817304476614,PAn Fried Momos,15016,,,R,2019-11-27 11:50:09,2015-10-20 08:43:16,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,81.653338585779,Steamed Basa,38867,,,R,2017-10-12 08:57:00,2017-08-22 10:58:11,t
+,f,65.4257425742574,Amway Nutrilite All Plant Protein with Double Toned Milk,39673,,,R,2019-01-30 21:15:11,2017-09-04 05:36:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,146.776717961762,Prawn Gyoza,40638,,,R,2017-10-12 08:57:39,2017-09-16 06:18:14,t
+,f,203.665222876953,Chicken Reuben Sandwich,57433,,,R,2018-06-07 16:59:07,2018-06-05 05:14:08,t
+,f,183.535419030637,Mushroom and Goat Cheese Quesadilla,55661,,,R,2018-05-17 02:03:07,2018-05-12 07:46:45,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,362.54857668096497,Banana Raisin Cake,48169,,,R,2017-12-23 14:05:19,2017-12-22 15:12:21,t
+,f,353.7,"Organic Soba Noodle, Red Dragon",58337,,,I,2018-06-18 11:26:41,2018-06-18 11:25:03,t
+,f,416.0,"Beetroot Millet Milk Powder, Earth Organic",76428,,,PF,2019-07-22 06:52:41,2019-07-22 06:46:39,t
+,f,337.755367864048,Whole Wheat Papdi,78862,,,R,2019-09-25 08:50:09,2019-08-31 05:00:46,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,347.0,"Cereals, QUAKER, hominy grits, white, quick, dry",3125,8.0,F,I,2017-10-12 08:37:19,2012-07-20 03:08:35,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,158.0,"Beef, variety meats and by-products, kidneys, cooked, simmered",4928,13.0,F,I,2017-10-12 08:38:32,2012-07-20 03:09:52,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,368.0,"Cereals, QUAKER, Instant Oatmeal, Banana Bread, dry",3167,8.0,F,I,2017-10-12 08:37:21,2012-07-20 03:08:37,f
+,f,176.753246753247,"Cheesy Fries, Burger King",36620,,,I,2017-07-24 04:24:18,2017-07-22 06:03:15,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,137.339055793991,"Oven Roasted Chicken, Footlong, Subway",38200,,,I,2017-08-21 08:07:52,2017-08-14 05:06:34,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,81.22706855791958,Sesame Smoothie,31714,,,R,2017-10-12 08:54:06,2017-04-30 08:50:41,t
+,f,257.497502361094,Kachori Air Fried,24362,,,R,2019-01-30 21:06:44,2017-01-04 11:27:33,t
+,f,155.27627131901,Aloo Dhokla Sabzi,41949,,,R,2019-01-30 22:32:40,2017-09-28 04:48:39,t
+,f,487.0,"Tortilla Chips, Lightly Salted, Doritos",53347,,,I,2018-04-05 09:52:22,2018-04-05 09:48:24,t
+,f,45.8333333333333,"Honeycrisp Apple Cider Blend, Litehouse",85606,,,PF,2019-12-05 08:58:45,2019-12-05 08:55:48,t
+,f,48.36,"Cold Extracted Fruit Juice, Pineapple+Mint, Second Nature",63874,,,PF,2018-11-07 11:21:23,2018-11-07 11:18:55,t
+,f,230.745495090458,Roti Pisang,63172,,,R,2019-07-15 07:20:03,2018-10-17 08:19:32,t
+,f,450.0,"Omypop Popcorn, Honey Cheese, SKS Food",77108,,,PF,2019-07-31 08:38:33,2019-07-31 08:34:57,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,368.0,"Cereals, corn grits, yellow, regular and quick, enriched, dry",3035,8.0,F,I,2017-10-12 08:37:16,2012-07-20 03:08:31,f
+,f,283.912368112544,Cinnamon Raisin Swirl bread,24551,,,R,2019-01-30 21:06:55,2017-01-11 06:55:25,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,246.0,Chilli Flakes,20869,,,R,2017-10-12 08:48:11,2016-10-04 04:30:12,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,373.0,"Cereals ready-to-eat, WEETABIX WHOLE WHEAT CEREAL",8814,8.0,F,I,2017-10-12 08:41:15,2012-07-20 03:12:41,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,477.0,Parle Magix Elaichi,18463,,,I,2017-10-12 08:46:55,2016-07-29 06:15:49,t
+,f,103.087419297385,Black Chana Potato Coconut Curry,29216,,,R,2019-01-30 22:10:46,2017-04-02 03:56:03,t
+,f,55.9809452487935,Beans and Drumstick Sambar,34768,,,R,2019-07-09 04:50:07,2017-06-21 06:53:11,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,205.40476644423296,Garlic Salsa,41061,,,R,2017-10-12 08:57:49,2017-09-21 07:32:02,t
+,f,240.554488537401,Pineapple Sweet Roll,51816,,,R,2018-03-05 06:01:35,2018-03-02 07:46:13,t
+,f,56.0,"Fruit Beverage, Cranberry Delight, Tropicana",52026,,,I,2018-03-05 14:23:06,2018-03-05 14:21:08,t
+,f,390.348314606742,Chana Manda Pitha,65436,,,R,2019-02-07 08:10:08,2018-12-21 08:02:10,t
+,f,21.1337853145553,"Flat White with Almond Milk, Starbucks",76577,,,RF,2019-07-24 08:47:32,2019-07-24 08:44:05,t
+,f,217.223868214626,Rice Chana Dal Dhokla,78970,,,R,2019-09-03 07:10:06,2019-09-03 05:03:30,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,101.0,"Puddings, vanilla, dry mix, regular, prepared with 2% milk",7167,19.0,F,I,2017-10-12 08:40:08,2012-07-20 03:11:31,f
+,f,178.560007630032,Custard with Fruits Sugar and Dry Fruits,30987,,,R,2019-01-30 22:13:49,2017-04-24 06:57:43,t
+,f,63.5023995958575,Onion Stalk Salad,15647,,,R,2019-01-30 21:44:13,2015-12-30 08:50:57,t
+,f,180.0,"Egg White And Cheese Omelette Sandwich, Subway",16601,,,I,2017-10-12 08:33:34,2016-05-03 14:48:44,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,228.0,"Double Crush, Cream Bell",38593,,,I,2017-08-17 09:19:53,2017-08-17 09:18:53,t
+,f,271.338057335145,Tutti Frutti Bread,32875,,,R,2019-01-30 21:12:54,2017-05-27 08:11:11,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,573.667038690476,Sugar Free Dark Chocolate with Nuts,38799,,,R,2017-10-12 08:56:58,2017-08-21 13:11:37,t
+,f,15.1815286624204,Ginger Tea with Skimmed Milk without Sugar,44672,,,R,2019-10-23 07:30:03,2017-10-31 17:46:10,t
+,f,61.0,"Dairy Free Milk Alternative, Chocolate, Koko",52493,,,I,2018-03-15 06:04:22,2018-03-15 05:40:36,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,130.666547943654,Vietnamese Vegetarian Steamed Rice Cake,41299,,,R,2017-10-12 08:57:54,2017-09-23 08:00:22,t
+,f,115.179419346086,Ayam Pongteh,64854,,,R,2018-12-28 10:00:03,2018-12-08 06:13:31,t
+,f,466.0,"Choco Pillows, Morrisons",61908,,,PF,2018-09-07 12:30:39,2018-09-07 12:24:03,t
+,f,195.04998862441496,Vegetable Chicken and Cheese Sandwich,76797,,,R,2019-11-28 08:40:04,2019-07-26 05:52:17,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,68.0,"Babyfood, fruit, bananas and pineapple with tapioca, junior",1472,3.0,F,I,2017-10-12 08:36:08,2012-07-20 03:07:24,f
+,f,134.0,"Fish, whitefish, mixed species, raw",5662,15.0,F,I,2017-09-27 12:44:20,2012-07-20 03:10:25,t
+,f,101.848532467305,Aloo Pulao,19115,,,R,2019-02-16 07:10:07,2016-08-22 05:03:53,t
+,f,81.2911413404114,Gavran Chicken,22654,,,R,2019-01-30 21:58:32,2016-11-21 13:05:11,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,261.184058972587,Chocolate Stuffed Flat Bread,32829,,,R,2017-10-12 08:54:38,2017-05-26 14:27:23,t
+,f,58.185344212172495,Mongolian Noodles,22282,,,R,2019-01-30 21:57:52,2016-11-10 07:15:33,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,60.6837606837607,Black Plum Curd Smoothie with Stevia,37275,,,R,2017-10-12 08:56:20,2017-08-03 05:52:28,t
+,f,52.630836479237,Chicken Soup with Broccoli and Macaroni,44621,,,R,2019-01-30 22:37:34,2017-10-31 10:40:02,t
+,f,281.53,"Lotus Stem Pickle, Nutty Yogi",59891,,,I,2018-07-30 11:52:32,2018-07-19 09:18:02,t
+,f,54.9755432036382,Sprouted Black Chickpea with Vegetables Salad without Salt,72155,,,R,2019-05-29 11:20:03,2019-05-15 11:23:28,t
+,f,150.934782608696,Jal Jeera Powder,57255,,,R,2018-10-30 05:26:07,2018-06-01 18:52:54,t
+,f,45.0,"Milk, Light, a2 Milk",83363,,,PF,2019-11-11 06:12:25,2019-11-11 06:10:09,t
+,f,131.617825103656,Mega Protein Burger,77111,,,R,2019-08-02 17:30:17,2019-07-31 08:39:33,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,223.0,"English muffins, wheat",6708,18.0,F,I,2017-10-12 08:39:37,2012-07-20 03:11:11,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,19.0,"Mustard greens, frozen, cooked, boiled, drained, without salt",4180,11.0,F,I,2017-10-12 08:38:05,2012-07-20 03:09:20,f
+,f,104.228464419476,Beetroot Leaves Stir Fry,28891,,,R,2019-01-30 22:10:21,2017-03-29 08:41:34,t
+,f,89.7666666666667,Peekaboo- Relish Smoothi,12920,,F,PF,,2014-10-13 17:39:08,t
+,f,64.8575031525851,Litchi Shake,17523,,,R,2019-12-03 15:10:04,2016-07-01 18:29:37,t
+,f,152.828234170761,Skinless Chicken Curry,27634,,,R,2019-08-28 11:20:04,2017-03-08 17:13:23,t
+,f,455.0,"Bran Biscuits, BelVita",17557,,,I,2017-10-21 10:05:40,2016-07-05 05:31:23,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,53.0977869852894,Ragi Barley Basil Seed Java with Buttermilk,44319,,,R,2017-10-30 07:13:01,2017-10-28 10:55:08,t
+,f,79.4149192162255,Ginger Tambli,45265,,,R,2019-01-30 22:38:42,2017-11-07 13:27:44,t
+,f,114.416927899687,Ghevda Dal,61302,,,R,2019-05-23 13:40:03,2018-08-21 09:01:15,t
+,f,157.743333808641,Pedal Ayam Goreng Kunyit,64938,,,R,2019-01-07 08:00:02,2018-12-11 06:33:34,t
+,f,381.0,"Superfood Trail Mix, Eat.fit",60498,,,I,2019-11-18 08:31:13,2018-08-01 07:18:43,t
+,f,359.0,"Quick Cook Pasta, Masala Ride, Tasty Treat",78281,,,PF,2019-08-16 12:59:17,2019-08-16 12:57:29,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,45.0,"Babyfood, juice, orange",1488,3.0,F,I,2017-10-12 08:36:08,2012-07-20 03:07:25,f
+,f,175.236111111111,Honey chilli Potatoes,448,,F,R,2019-01-30 21:24:53,2012-09-22 15:29:48,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,42.3728813559322,"Cocoa Cappuccino (Tall), Starbucks",29521,,,I,2017-04-06 06:55:41,2017-04-06 06:53:11,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,183.0,"McDONALD'S, Premium Grilled Chicken Classic Sandwich",7876,21.0,F,I,2017-10-12 08:40:41,2012-07-20 03:12:01,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,350.0,"Basmati Rice, Pulav, Daawat",36306,,,I,2017-08-12 10:25:37,2017-07-18 13:11:09,t
+,f,148.315915743048,Paneer ka Kut,30531,,,R,2019-01-30 22:12:59,2017-04-17 05:25:59,t
+,f,241.333333333333,"Choco Dip Softie, Burger King",36679,,,I,2017-07-24 04:55:01,2017-07-24 04:50:41,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,246.466666666667,Brown Bread with Light Butter,44624,,,R,2017-11-02 05:12:30,2017-10-31 10:47:56,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,21.1416490486258,"V8 Vfusion Energy, Pomegranate Blueberry, Campbells",45708,,,I,2017-11-14 11:00:07,2017-11-14 10:55:40,t
+,f,357.142857142857,"GlycoFuse, Gaspari Nutrition",58095,,,I,2018-06-14 06:29:24,2018-06-14 06:26:18,t
+,f,501.0,"Dark Passion Wafer Bars, Dark Chocolate, Amul",52567,,,I,2018-03-19 12:52:04,2018-03-19 12:45:06,t
+,f,384.54,"Gold Whey, Banana, Royalent Nutrition",58712,,,I,2018-06-26 12:39:24,2018-06-26 12:36:13,t
+,f,54.5354140649035,Sup Siam Daging,70422,,,R,2019-05-07 14:40:03,2019-04-13 16:37:45,t
+,f,89.9174700555069,Baked Tomato Spaghetti,80126,,,R,2019-10-30 04:30:17,2019-09-20 08:51:42,t
+,f,135.002978423144,Chicken Chukka,12141,,F,R,2019-01-30 21:34:15,2014-06-01 19:05:27,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,323.0,"Brotwurst, pork, beef, link",2720,7.0,F,I,2017-10-12 08:37:04,2012-07-20 03:08:17,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,37.0,"Golden Pear With Aloe Vera,  Allswell",36084,,,I,2017-08-12 05:53:20,2017-07-15 06:10:31,t
+,f,114.374407283573,Kaddu Paneer Sabji,29152,,,R,2019-01-30 22:10:42,2017-03-31 17:02:04,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,207.13,"Chicken Popcorn Rice Bowlz, KFC",33593,,,I,2017-07-19 07:39:24,2017-06-03 10:31:22,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,180.614576622548,Finger Millet Carrot Roti,42872,,,R,2017-10-12 08:58:32,2017-10-10 12:08:03,t
+,f,109.739436619718,Milk with Nutri Grain,44434,,,R,2019-01-30 22:37:13,2017-10-30 07:36:04,t
+,f,653.3333333333329,"Crunchy Peanut Butter, 55% Dark Chocolate Peanut Butter, All Over Nuts",53776,,,I,2018-04-12 05:53:19,2018-04-12 05:50:03,t
+,f,85.3500350706135,Maroi Bori Thongba,55911,,,R,2019-01-30 22:54:06,2018-05-16 08:55:56,t
+,f,277.444129798579,Pork Neck Satay,65291,,,R,2019-02-07 08:10:02,2018-12-19 03:40:57,t
+,f,15.7606745306529,Sup Labu Air,68731,,,R,2019-04-15 12:40:02,2019-03-02 06:10:41,t
+,f,24.0,"Multi Greens & Fruits Multivitamin Tablet, MuscleXP",68943,,,PF,2019-03-09 04:31:53,2019-03-09 04:24:21,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,40.0,Corn beverage,8793,14.0,F,I,2017-10-12 08:41:14,2012-07-20 03:12:40,t
+,f,373.0,Sausage Rolls,16793,,,I,2017-09-27 13:40:47,2016-05-13 14:02:26,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,39.0,"Squash, winter, butternut, frozen, cooked, boiled, with salt",4639,11.0,F,I,2017-10-12 08:38:22,2012-07-20 03:09:40,f
+,f,394.0,"Fruit n Fibre Muesli, Bagrry's",11966,,F,PF,2017-07-26 05:28:43,2014-04-15 14:14:55,t
+,f,42.3728813559322,"Angry Man Pale Ale, Murray’s Beer",38290,,,I,2017-08-14 09:43:56,2017-08-14 09:43:03,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,371.5,"Protein Powder, Vanilla, Healthkart",36189,,,I,2017-08-12 09:19:09,2017-07-17 07:54:41,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,364.0,Cannelloni Pasta,39798,,,I,2017-09-05 09:51:54,2017-09-05 09:50:18,t
+,f,428.57142857142895,"Xs Protein Chips, Barbeque, Amway",50254,,,I,2018-02-03 19:45:05,2018-02-03 19:42:29,t
+,f,85.0,"Pop Mie Mi Instan Cup, Rasa Ayam, Indomie",63989,,,PF,2018-11-09 10:48:54,2018-11-09 10:44:29,t
+,f,156.520978859574,High Protein Chicken Salad,55799,,,R,2019-01-30 22:53:56,2018-05-14 13:14:11,t
+,f,41.0,"Justea Peach Green Tea, Yeo's",67575,,,PF,2019-02-12 08:06:01,2019-02-12 08:04:41,t
+,f,195.65968924347,Crispy Shredded Chicken in Thai Sweet Chilli Sauce,62212,,,R,2019-07-10 05:00:06,2018-09-15 18:46:18,t
+,f,40.1016787485692,Tumis Daun Pepaya,63856,,,R,2018-12-11 11:05:08,2018-11-07 09:12:49,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,113.0,"Pork, cured, ham and water product, shank, bone-in, unheated, separable lean only",3883,10.0,F,I,2017-10-12 08:37:49,2012-07-20 03:09:08,f
+,f,226.526805778491,Beer-Batter Fried Squid,14033,,,R,2018-12-20 04:40:01,2015-07-03 08:52:25,t
+,f,48.0,Sprite,9453,,F,I,2017-09-27 13:40:24,2012-09-06 19:40:18,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,236.0,"Pork, fresh, shoulder, whole, separable lean and fat, raw",3710,10.0,F,I,2017-10-12 08:37:43,2012-07-20 03:09:00,f
+,f,248.7,"Falafel & Halloumi Hot Wrap, Pret",39917,,,I,2017-09-06 13:21:26,2017-09-06 13:18:45,t
+,f,150.244917955597,Paneer Cucumber Sandwich,19048,,,R,2019-02-06 11:10:02,2016-08-17 07:37:38,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,140.0,Boniato,38840,,,I,2017-08-22 05:54:29,2017-08-22 05:52:16,t
+,f,59.3220338983051,"Organic Bulgarian Yogurt, White Mountain",49244,,,I,2018-01-17 04:29:12,2018-01-17 04:23:34,t
+,f,129.029100123138,Noodles with Tofu,44329,,,R,2019-01-30 22:37:02,2017-10-28 11:32:44,t
+,f,558.0,"Popicorn Yummy Butter, Timla Foods",51054,,,I,2018-02-18 04:59:34,2018-02-18 04:55:38,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,112.62,"Barbeque Sauce, Veeba",46416,,,I,2017-11-24 20:30:00,2017-11-24 20:27:16,t
+,f,395.0,"Ginger & Mango Nutrition Bar, Sirimiri",62262,,,PF,2018-09-19 15:16:20,2018-09-19 14:56:57,t
+,f,229.22118989405,Salt Fish Ball,77202,,,R,2019-08-20 12:40:05,2019-08-01 07:30:29,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,75.0,Neem fruit,819,,F,I,2017-10-12 08:35:33,2012-07-20 03:07:00,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,145.0,"Beef, chuck, shoulder clod, shoulder tender, medallion, separable lean and fat, trimmed to 0"" fat, choice, raw",8055,13.0,F,I,2017-10-12 08:40:47,2012-07-20 03:12:09,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,229.0,"Beef, chuck eye roast, boneless, America's Beef Roast, separable lean and fat, trimmed to 0"" fat, select, cooked, roasted",8136,13.0,F,I,2017-10-12 08:40:50,2012-07-20 03:12:13,f
+,f,45.0993055555556,Brinjal Theeyal,35884,,,R,2019-01-30 22:22:36,2017-07-12 13:45:43,t
+,f,403.225806451613,"Mojo Sauce, Fields Good Chicken",34942,,,I,2017-06-23 15:52:47,2017-06-23 15:47:44,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,83.9367084340319,Steamed Multi Pulse Vada,25918,,,R,2017-10-12 08:51:05,2017-02-08 10:45:45,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,186.117053481332,Beef Croquettes Shallow Fried,38377,,,R,2017-10-12 08:56:49,2017-08-16 04:27:38,t
+,f,135.293528876052,Murukku Chat,44676,,,R,2019-01-30 22:37:38,2017-11-01 09:31:01,t
+,f,55.933289867079694,Tamatar Mirchi ki Sabji,52046,,,R,2019-01-30 22:48:30,2018-03-05 17:40:44,t
+,f,270.394108642588,Kering Tempeh dengan Teri,70225,,,R,2019-04-23 11:20:03,2019-04-09 18:37:04,t
+,f,194.744982909139,Kuwaiti Cinnamon Crumble Apple Pie,57835,,,R,2018-07-24 05:24:08,2018-06-11 12:58:55,t
+,f,205.183532910699,Rohu Fish Paturi,58566,,,R,2018-06-30 02:54:07,2018-06-23 09:34:24,t
+,f,307.1,"Red Rice Cakes, Nutriplato",81118,,,PF,2019-10-05 03:58:17,2019-10-05 03:53:44,t
+,f,85.7122711542693,Surti Papdi Lilva Kurma,87062,,,R,2020-01-05 04:20:06,2020-01-01 12:57:35,t
+,f,387.010595474946,Blueberry Cream Cheese Pastry,90027,,,R,2020-02-03 13:00:06,2020-02-01 10:17:48,t
+,f,74.2951430378857,Strawberry and Fruit Milkshake,93847,,,R,2020-03-26 03:30:06,2020-03-21 11:42:58,t
+,f,87.8086801809475,Bubur Sup,74082,,,R,2020-05-16 07:10:11,2019-06-14 15:01:17,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,135.0,"Agave, cooked (Southwest)",8673,24.0,F,I,2017-10-12 08:41:09,2012-07-20 03:12:35,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,3.7111957362903,Cumin Carom Lemongrass Water,37721,,,R,2017-10-12 08:56:33,2017-08-09 09:42:48,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,199.0,"Pork, fresh, loin, blade (roasts), boneless, separable lean and fat, cooked, roasted",3971,10.0,F,I,2017-10-12 08:37:53,2012-07-20 03:09:11,f
+,f,67.0417623320114,Pasta with Red and White Sauce,23838,,,R,2019-01-30 22:00:51,2016-12-20 07:28:41,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,70.5,"Sofit Soya Milk, Kesar Pista, Godrej",19058,,,I,2017-10-12 08:47:15,2016-08-17 09:20:10,t
+,f,0.0,--UNKNOWN--,24874,,,R,2019-01-30 22:03:12,2017-01-19 17:02:57,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,170.0,Kacha Aam Candy,39946,,,I,2017-09-06 16:42:09,2017-09-06 16:38:10,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,345.0,"Cereal Bar, Strawberry and Chocolate, Trio",43690,,,I,2017-11-23 16:04:41,2017-10-19 07:13:39,t
+,f,121.010579809855,Sweet and Crunchy Quinoa Salad,56611,,,R,2019-01-30 22:55:04,2018-05-25 15:18:32,t
+,f,221.720767158911,Khobz Yafai,56651,,,R,2018-05-29 03:56:07,2018-05-26 03:50:13,t
+,f,360.0,"Instant Green Coffee Premix, Lemon Flavour, Neuherbs",57747,,,I,2018-06-09 10:35:13,2018-06-09 10:33:57,t
+,f,80.761841227485,Bacon Vegetable Stew,75529,,,R,2019-07-29 17:50:06,2019-07-06 12:02:58,t
+,f,410.0,"Organic Black Sesame Spread, Lohas",71728,,,PF,2019-05-08 11:09:29,2019-05-08 11:08:02,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,247.0,"Chicken, broilers or fryers, neck, meat and skin, cooked simmered",1948,5.0,F,I,2017-10-12 08:36:28,2012-07-20 03:07:45,f
+,f,82.2845360824742,Apple and Oats Smoothie,19479,,,R,2019-06-08 09:30:06,2016-09-03 06:05:33,t
+,f,21.9234734053976,Tomato Cucumber Capsicum Cabbage Salad,20377,,,R,2019-01-30 21:53:54,2016-09-22 13:06:22,t
+,f,329.057676494773,haldi ka achar,14045,,,R,2018-11-19 13:40:07,2015-07-04 16:42:33,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,45.7124183006536,Blue Grapes Juice,15188,,,R,2017-10-12 08:44:58,2015-11-05 07:15:29,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,294.0,"Pineapple Jam, Patanjali",23737,,,I,2017-10-12 08:49:48,2016-12-17 09:12:37,t
+,f,239.571612586201,Multigrain Moong Parantha,37347,,,R,2019-01-30 21:14:16,2017-08-04 06:09:28,t
+,f,369.230769230769,"Mini Cinnis, Cinnamon, Pillsbury",49264,,,I,2018-01-17 06:39:03,2018-01-17 06:35:03,t
+,f,192.665185185185,Eat Better Snack Kit,52445,,,R,2018-03-19 15:01:55,2018-03-14 10:34:02,t
+,f,132.503500354717,Chicken Egg  Potato Salad with Lettuce,44894,,,R,2019-01-30 22:38:01,2017-11-03 12:27:58,t
+,f,200.0,"Belly Loss Fiber Powder, Kitsui",65125,,,PF,2018-12-14 07:19:48,2018-12-14 07:13:26,t
+,f,65.9490568361712,Caribbean Rum Punch,54731,,,R,2018-05-02 05:55:45,2018-04-27 15:42:47,t
+,f,571.428571428571,"Fritos Corn Chips, Chilli Cheese, Fritolay",79311,,,PF,2019-09-06 14:55:49,2019-09-06 14:51:39,t
+,f,228.070175438596,"Irish Brand Black Pudding, Winston's",75581,,,PF,2019-07-09 07:29:50,2019-07-09 07:23:37,t
+,f,9.29919678714859,Apple Cider Vinegar And Honey In Luke Warm Water,15438,,,R,2020-01-17 12:10:04,2015-12-09 09:00:41,t
+,f,143.164556962025,Canned Tuna Sandwich with Tomato Sauce,39106,,,R,2020-02-25 17:50:04,2017-08-28 10:26:49,t
+,f,144.772117962466,"Herbed Chicken Romesco with Sauteed Vegetable Hash, Freshly Inc",96427,,,RF,2020-05-05 06:38:59,2020-05-05 06:34:45,t
+,f,105.94349046479,Grilled Sweet Potato Tikki,82613,,,R,2019-11-07 12:20:04,2019-10-30 16:56:35,t
+,f,50.205040091638,Orange Pineapple Green Smoothie,94028,,,R,2020-03-27 04:40:05,2020-03-24 08:23:36,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,296.0,Khoyra dried,871,,F,I,2017-10-12 08:35:41,2012-07-20 03:07:01,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,226.831238779174,Surali Vadi,21382,,,R,2017-10-12 08:48:29,2016-10-15 05:10:45,t
+,f,114.027434578123,Boiled Vegetable Kofta,36460,,,R,2019-01-30 22:23:40,2017-07-20 09:50:24,t
+,f,52.0,Plum,787,,F,I,2017-09-27 13:35:07,2012-07-20 03:06:59,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,102.0,"Greek Yoghurt, Stawberry, Grekyo",38647,,,I,2017-08-17 13:27:33,2017-08-17 13:21:15,t
+,f,210.703371692408,One-Pan Sriracha Chicken and Veggies,39243,,,R,2018-02-05 09:15:03,2017-08-29 12:25:19,t
+,f,239.150173611111,Cucumber Kachori,27991,,,R,2018-04-04 04:16:23,2017-03-15 18:05:45,t
+,f,209.78272022831496,Boiled Egg Sandwich without Butter,42752,,,R,2019-01-30 21:16:12,2017-10-09 09:08:20,t
+,f,370.0,"Vital Wheat Gluten, Urban Platter",50647,,,I,2018-02-14 13:09:18,2018-02-14 13:04:03,t
+,f,61.063030119583,Chilakada Dumpala Sambar,52471,,,R,2019-01-30 22:48:56,2018-03-14 18:35:48,t
+,f,141.99725166863,Es Cappucino Cincau,63401,,,R,2019-01-24 06:00:02,2018-10-25 12:36:31,t
+,f,260.0,"Harissa Dressing, Veeba",60569,,,I,2018-08-02 04:53:05,2018-08-02 04:49:51,t
+,f,64.0,"NutriSoy High Calcium Fresh Soya Milk, F&N",74404,,,PF,2019-06-20 13:16:30,2019-06-20 13:10:45,t
+,f,253.0,"Snackers Chicken Malai Seekh Kebab, Meatzza",73504,,,PF,2019-06-05 09:11:19,2019-06-05 09:04:30,t
+,f,200.28270501924897,Oats and Gulkand Kheer,80803,,,R,2019-10-14 14:00:09,2019-10-01 05:52:54,t
+,f,355.555555555556,"Chocolate Peanut Butter Bar, Attain",88162,,,PF,2020-01-13 12:50:02,2020-01-13 12:46:38,t
+,f,464.0,Cacao Nibs,22763,,,I,2017-09-27 13:41:07,2016-11-23 13:00:24,t
+,f,285.4,"Vachan Paneer, Sarda Dairy",66791,,,PF,2019-01-21 09:44:56,2019-01-21 09:42:46,t
+,f,223.74616519174,Chicken Hot Dog on a Baguette,90134,,,R,2020-02-05 05:50:05,2020-02-03 07:36:06,t
+,f,500.0,Karela Chips,15661,,,I,2020-04-04 11:57:30,2015-12-30 15:01:09,t
+,f,466.666666666667,"Mi Instan Kuah, Tongseng Ayam, Sarimi",75353,,,PF,2019-07-05 02:56:41,2019-07-05 02:53:27,t
+,f,216.666666666667,"Es Krim Frost Bite Pari Pari Vanila, Glico Wings",88514,,,PF,2020-01-17 03:30:56,2020-01-17 03:27:52,t
+,f,156.62044241889,Garlic Butter Potato,96438,,,R,2020-05-07 05:30:19,2020-05-05 07:35:40,t
+,f,423.076923076923,"Protein Bar, Chocolate Chip, RXbar",77850,,,PF,2019-08-08 17:32:08,2019-08-08 17:29:04,t
+,f,52.4,"Vfresh 100% Apple Juice, Vinamilk",89568,,,PF,2020-01-28 13:59:56,2020-01-28 13:54:37,t
+,f,53.9640095791995,Tofu Cucumber Salad,92687,,,R,2020-03-16 04:30:05,2020-03-05 06:03:23,t
+,f,263.37829668247,Wheat Bonda,50069,,,R,2020-05-04 06:30:03,2018-02-01 17:04:16,t
+,f,14.6705523175132,Singgang Bendi,68162,,,R,2019-02-27 12:50:02,2019-02-20 10:33:50,t
+,f,171.812131224923,Bebek MAsak Tauco,87738,,,R,2020-01-27 10:30:06,2020-01-08 22:10:47,t
+,f,520.089219161894,Korean Fish Cake,57913,,,R,2020-03-10 04:00:14,2018-06-12 09:59:05,t
+,f,246.491043775344,Urad Dal Stuffed Paratha,35465,,,R,2020-05-04 06:10:02,2017-07-04 17:50:22,t
+,f,9.43448330282179,Shan Vegetable Soup,87025,,,R,2020-01-06 05:10:12,2019-12-31 09:15:57,t
+,f,386.138613861386,"100% Whey, Stacker2",86070,,,PF,2019-12-11 07:42:06,2019-12-11 07:40:01,t
+,f,337.762224352828,Kue Peneram,62944,,,R,2020-03-02 04:20:07,2018-10-11 15:34:12,t
+,f,232.516719752574,Cheesy Chicken Meatball Roll,59022,,,R,2020-04-17 05:10:03,2018-07-02 11:46:25,t
+,f,454.0,"Calming Blucha, Sprig",81617,,,PF,2019-12-12 17:10:06,2019-10-15 10:33:30,t
+,f,108.497874427731,Teh Ais Cincau,62852,,,R,2020-02-07 03:10:04,2018-10-10 17:58:20,t
+,f,295.566502463054,"Smokehouse Brisket Sandwich, Arby's",85101,,,RF,2020-05-15 12:26:34,2019-11-30 05:15:15,t
+,f,54.0,"Fruit Beverage, Orange, Leh Berry",80353,,,PF,2019-09-24 12:22:43,2019-09-24 12:19:35,t
+,f,61.336882865440494,Strawberry Lassi,19056,,,R,2020-03-26 12:40:03,2016-08-17 08:49:35,t
+,f,124.0,"Digant Organic Green Tea, Mint & Lemongrass, Grandeur Biosciences",95599,,,PF,2020-04-17 07:22:10,2020-04-17 07:14:52,t
+,f,106.696837987613,mushroom fried rice ,10437,,F,R,2020-01-09 06:10:02,2013-06-24 12:58:42,t
+,f,399.41423169474,Vegetarian Mee Siam,92257,,,R,2020-03-31 08:20:36,2020-02-27 14:09:07,t
+,f,152.830808018515,Gnocchi With Mushroom,70764,,,R,2019-05-09 12:50:05,2019-04-20 09:32:31,t
+,f,226.610069840615,Beef Mince Potato Chops,93725,,,R,2020-03-24 07:10:09,2020-03-20 09:49:26,t
+,f,123.893805309735,"Yogurt Cup, Strawberries & Cream, Trader's Joe",73177,,,PF,2019-06-01 04:57:45,2019-06-01 04:50:45,t
+,f,153.174751055166,Aloo Tikki Burger,85843,,,R,2020-01-22 12:50:08,2019-12-09 06:09:41,t
+,f,447.0,"Nuttikrust Caramelised Oat Biscuits, Bakers",93778,,,PF,2020-03-21 04:14:19,2020-03-21 04:10:21,t
+,f,70.2600382972455,Matar Anday,23759,,,R,2020-05-21 08:35:29,2016-12-19 05:00:36,t
+,f,191.862903225806,Mango Compote,97606,,,R,2020-06-09 02:40:23,2020-06-08 07:47:48,t
+,f,390.0,"100% Premium Whey Protein, Blueberry Muffin, One Science Nutrition",97996,,,PF,2020-06-19 01:32:55,2020-06-19 01:29:07,t
+,f,5.0,"Amino Charge, Melon Twist Flavour, MuscleBlaze",85810,,,PF,2019-12-07 13:18:43,2019-12-07 13:15:44,t
+,f,151.626555790087,Sago Vermicelli Kheer,38663,,,R,2020-07-06 16:00:08,2017-08-18 06:21:49,t
+,f,334.0,"Raw Durian Blossom Honey, Signature Market",98561,,,PF,2020-07-08 03:12:13,2020-07-08 03:00:13,t
+,f,159.151159647911,Vegetable Brinji Rice,79925,,,R,2020-07-21 04:30:03,2019-09-18 02:43:19,t
+,f,126.633926609536,kothamalli chutney,13012,,F,R,2020-08-03 04:40:02,2014-11-01 05:14:50,t
+,f,425.0,"Tropical Fruits Granola, Tesco",88231,,,PF,2020-08-07 11:40:51,2020-01-14 06:51:58,t
+,f,177.465352289096,Spicy Tuna,99539,,,R,2020-08-14 07:00:07,2020-08-10 16:31:14,t
+,f,142.857142857143,"Tropical Passion Black Tea, The Coffee Bean & Tea Leaf",79802,,,PF,2020-08-18 12:25:52,2019-09-16 10:16:17,t
+,f,363.333333333333,"Gold Series Whey Gold Whey Protein Isolate, Chocolate Icecream, Corebolics",100227,,,PF,2020-08-27 12:52:57,2020-08-27 12:43:11,t
+,f,473.0,"Multigrain Chips, Dahi Papdi Chaat, Too Yumm!",55138,,,I,2020-09-03 12:17:32,2018-05-03 14:11:59,t
+,f,23.1638418079096,"Tran Quini, Relax",18296,,,I,2020-09-14 09:31:14,2016-07-23 13:16:53,t
+,f,504.5,"Oatmeal Yogurt Fruit, Ocak",99541,,,PF,2020-09-14 12:21:00,2020-08-10 16:31:36,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,132.0,"Beans, black, mature seeds, cooked, boiled, with salt",6009,16.0,F,I,2017-10-12 08:39:12,2012-07-20 03:10:40,f
+,f,41.2833495618306,Atta Soup,19570,,,R,2019-01-30 21:52:15,2016-09-06 10:27:04,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,58.0,"Babyfood, fruit, apple and raspberry, junior",1470,3.0,F,I,2017-10-12 08:36:08,2012-07-20 03:07:24,f
+,f,485.0,"Oatmeal Cookies, Unibic Anzac",9510,,F,I,2017-09-27 13:40:25,2012-09-07 21:23:44,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,265.51724137931,Basil Seed with Blue Curacoa,40581,,,R,2017-10-12 08:57:38,2017-09-15 10:06:18,t
+,f,74.7266300078555,Oats with Low Fat Curd,31854,,,R,2019-01-30 22:15:45,2017-05-02 12:22:23,t
+,f,130.623486624673,Pyaz Tamatar Dalia Moong Dal aur Ghee Khichdi,42490,,,R,2019-01-30 22:33:31,2017-10-05 13:17:59,t
+,f,857.142857142857,"Fresho Organic Pure Cow Ghee, Bigbasket",68493,,,PF,2019-02-26 08:53:16,2019-02-26 08:50:01,t
+,f,282.0,"Ice Cream Sandwich, Vanilla, Amul",50828,,,I,2018-02-16 09:56:29,2018-02-16 09:53:13,t
+,f,220.588235294118,"Bouchees aux Haricots Noirs, oh naturel!",59517,,,I,2018-07-09 15:46:02,2018-07-09 15:40:55,t
+,f,371.42857142857093,"Isorich Whey Protein, Cardamom, Avvatar",67056,,,PF,2019-01-29 05:27:34,2019-01-29 05:15:50,t
+,f,185.188073394495,Mint Julep,78231,,,R,2019-09-02 13:30:04,2019-08-16 06:48:27,t
+,f,428.57142857142895,"Protein Stix, Spicy Sweet Peppers, Iwon Organics",75452,,,PF,2019-07-06 03:13:24,2019-07-06 03:10:08,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,45.0,"Fast foods, salad, vegetable, tossed, without dressing, with shrimp",7626,21.0,F,I,2017-10-12 08:40:31,2012-07-20 03:11:50,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,374.285714285714,"100% Hydrolyzed Whey Protein, Scitec Nutrition",35795,,,I,2017-08-10 14:29:16,2017-07-11 10:02:58,t
+,f,30.118110236220495,Green Juice,12697,,F,PF,2016-11-14 09:13:53,2014-09-10 12:16:43,t
+,f,94.0,chicken gizzard,11667,,,I,2019-12-03 07:05:29,2014-02-10 13:03:58,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,227.09887118655897,Lehsun ke Patte ke Cheele,24648,,,R,2017-10-12 08:50:20,2017-01-13 09:37:32,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,192.431985485684,Ghiya Pyaaz stuffed Roti,35551,,,R,2017-10-12 08:55:35,2017-07-06 05:46:56,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,342.47,"Dates, Falcon",39707,,,I,2017-09-04 14:01:50,2017-09-04 12:25:44,t
+,f,494.0,"Dairy Milk Silk, Mocha Caramello, Cadbury",50957,,,I,2018-02-17 09:28:58,2018-02-17 09:25:11,t
+,f,505.0,"Dairy Milk Tiffin Biscuit Bar, Cadbury",53095,,,I,2018-04-04 07:54:19,2018-03-31 16:34:45,t
+,f,174.152153987168,"Crunchy Taco Supreme, Taco Bell",77046,,,RF,2019-07-30 12:14:48,2019-07-30 12:12:03,t
+,f,363.8,"Corn Daliya, Raw",46162,,,I,2017-11-20 13:12:17,2017-11-20 13:06:07,t
+,f,403.666666666667,"Green Coffee Powder, Ginger, Gruner",74393,,,PF,2019-06-20 12:42:32,2019-06-20 12:41:13,t
+,f,153.684210526316,"Vegetarian Mock Abalone, Mili",66889,,,PF,2019-01-23 11:55:01,2019-01-23 11:53:16,t
+,f,222.222222222222,"Sprouted Flax Seed Bread, Alvarado St. Bakery",68155,,,PF,2019-02-20 10:05:45,2019-02-20 10:02:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,176.0,"Beef, chuck, shoulder clod, shoulder top and center steaks, separable lean and fat, trimmed to 0"" fat, select, cooked, grilled",8061,13.0,F,I,2017-10-12 08:40:47,2012-07-20 03:12:10,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,170.566265060241,UFS grilled pita with chicken tikka ,10454,,F,R,2017-10-12 08:41:58,2013-06-28 00:47:47,f
+465b1efff1dda35f6d597ecfdbac002b,f,356.666666666667,QNT meta pure whey protein,11756,,F,I,2017-10-12 08:43:11,2014-02-26 16:48:10,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,78.6666666666667,Ginger Beer Shandy,23287,,,I,2017-10-12 08:49:33,2016-12-08 05:24:08,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,12.48,Rum Soda,31882,,,R,2017-10-12 08:54:13,2017-05-02 16:23:42,t
+,f,75.02312347766889,Black Bean Chicken Soup,31451,,,R,2019-01-30 22:14:46,2017-04-28 06:03:16,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,128.904202864522,Tuna Pie,43088,,,R,2017-10-16 06:09:46,2017-10-12 09:13:41,t
+,f,200.499306518724,Pineapple Cheese Skewer,55144,,,R,2018-05-11 15:18:58,2018-05-03 14:32:45,t
+,f,376.74,"Isolate Whey Protein, American IceCream, Rektron",56617,,,I,2018-05-25 16:19:38,2018-05-25 16:15:22,t
+,f,63.7066872461522,Chicken Bhel,60601,,,R,2019-01-30 23:01:18,2018-08-02 10:33:37,t
+,f,207.98593259434696,Caramel Apple Pudding,61864,,,R,2018-10-06 19:23:07,2018-09-06 16:56:15,t
+,f,28.0,"Chaach, Gyan Dairy",62798,,,PF,2018-10-09 12:48:18,2018-10-09 12:46:27,t
+,f,114.756271433332,Veggie Pesto Pizza,77092,,,R,2019-10-28 08:10:04,2019-07-31 07:32:58,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,33.0,"SILK Unsweetened, soymilk",5979,16.0,F,I,2017-10-12 08:39:11,2012-07-20 03:10:39,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,265.0,"McDONALD'S, Double Cheeseburger",7826,21.0,F,I,2017-10-12 08:40:39,2012-07-20 03:11:59,f
+,f,179.66043133979,Baby Corn Bonda,15266,,,R,2018-05-19 07:19:07,2015-11-19 08:30:23,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,3.8125,Turmeric Water,26308,,,R,2017-10-12 08:51:19,2017-02-14 16:45:36,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,382.35294117647106,"Whey Protein Powder, Chocolate,  Muscle Milk",32590,,,I,2017-05-27 11:07:29,2017-05-24 06:21:28,t
+,f,128.164706752459,Mutton Khabsa,38286,,,R,2018-08-31 03:49:08,2017-08-14 09:21:41,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,197.514150943396,Osso Buco,43354,,,R,2017-10-24 05:19:13,2017-10-16 10:37:04,t
+,f,101.245870151421,Tandoori Tofu,58177,,,R,2018-07-12 02:19:07,2018-06-15 06:20:57,t
+,f,103.308042488619,Cooked Ambemohar Rice,81067,,,R,2019-10-04 08:20:38,2019-10-04 06:48:44,t
+,f,466.6,"Crisps Quinoa, Jaggery, Organic Farmers Co.",59805,,,I,2018-07-17 13:03:15,2018-07-17 12:59:45,t
+,f,249.49137779341896,Multigrain Honey Oat Bread,53402,,,R,2018-04-10 12:05:44,2018-04-06 11:27:20,t
+,f,161.912900057567,Black Gram Adai,79289,,,R,2019-11-27 09:40:08,2019-09-06 10:52:00,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,36.0,"Collards, frozen, chopped, cooked, boiled, drained, without salt",4090,11.0,F,I,2017-10-12 08:37:58,2012-07-20 03:09:16,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,212.0,"Beef, round, eye of round, roast, separable lean and fat, trimmed to 1/8"" fat, choice, cooked, roasted",5171,13.0,F,I,2017-10-12 08:38:41,2012-07-20 03:10:04,f
+,f,56.9081869406695,Kakadi Angoor ki Sabzi,13682,,,R,2019-01-30 21:37:30,2015-03-19 04:09:52,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,595.0,"Nuts, Almonds, Dry Roasted, Without Salt Added",4791,12.0,F,I,2017-10-12 08:38:27,2012-07-20 03:09:46,f
+,f,160.592643051771,Red Lentil Dosa,34363,,,R,2018-10-01 14:13:07,2017-06-14 13:03:40,t
+,f,162.411791407098,Cabbage Idli,19746,,,R,2019-03-29 14:30:03,2016-09-10 05:09:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,486.0,"Soja, St.Hubert",33541,,,I,2017-06-03 04:38:24,2017-06-03 03:48:57,t
+,f,105.0,"Flan Ser sabor Vainilla, Danone",49780,,,I,2018-01-26 11:44:00,2018-01-26 11:36:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,157.384691684576,Ghee Pathiri,47784,,,R,2017-12-19 05:29:53,2017-12-16 08:14:05,t
+,f,118.58900187912,Egg Burnt Garlic Rice,70751,,,R,2019-12-12 16:50:08,2019-04-20 08:12:03,t
+,f,73.3333333333333,"Less Sugar Greek Yogurt, Gili Cherry, Chobani",69251,,,PF,2019-03-13 08:14:22,2019-03-13 08:11:14,t
+,f,114.93950790628,Sorshe Diye Kancha Aam Makha,55711,,,R,2019-05-03 12:40:03,2018-05-12 12:29:18,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,19.0,"Soup, gazpacho, canned, ready-to-serve",2272,6.0,F,I,2017-10-12 08:36:42,2012-07-20 03:07:58,t
+,f,116.0,"Banana, ripe",737,,F,I,2019-09-13 07:22:07,2012-07-20 03:06:57,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,235.0,"HOT POCKETS, CROISSANT POCKETS Chicken, Broccoli, and Cheddar Stuffed Sandwich, frozen",7980,22.0,F,I,2017-10-12 08:40:45,2012-07-20 03:12:06,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,124.0,"Macaroni, whole-wheat, cooked",7497,20.0,F,I,2017-10-12 08:40:24,2012-07-20 03:11:45,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,133.863636363636,"Chicken Guerrero Burrito Bowl, Guzman Y Gomez",32751,,,I,2017-05-29 05:19:45,2017-05-25 15:33:35,t
+,f,292.659003164534,Chicken Garlic Bread,26467,,,R,2019-01-30 21:08:36,2017-02-16 11:06:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,25.1411468607578,Tea with Soy Milk and Sugar Free,37234,,,R,2017-10-12 08:56:19,2017-08-02 20:09:43,t
+,f,125.558945191313,Paneer Mirch Masala,52055,,,R,2019-01-30 22:48:32,2018-03-05 19:36:47,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,436.0,"5 Star Chocolate Home Treats, Cadbury",48297,,,I,2017-12-27 11:44:16,2017-12-27 11:37:05,t
+,f,280.0,"Soft Tiger Bread, Warburtons",50825,,,I,2018-02-16 09:50:50,2018-02-16 09:44:33,t
+,f,116.602621063844,"Jeera Rice, InnerChef",58934,,,R,2018-07-07 10:16:06,2018-06-30 11:25:19,t
+,f,72.97061512229358,Beans and Matki Bhaji,82320,,,R,2019-11-01 16:30:06,2019-10-25 13:45:00,t
+,f,321.0,"Goji Berry, Nutty Yogi",58487,,,I,2018-06-22 07:46:49,2018-06-21 11:58:53,t
+,f,161.166378092459,Malabar Spinach and Sesame Seed Sabji,82580,,,R,2019-11-11 17:50:05,2019-10-30 10:42:10,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,117.785684401143,"Spicy Chicken Bowl Big, Picantos",14184,,,R,2017-10-12 08:44:26,2015-07-17 08:32:03,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,99.0,"Beef stew, canned entree",7987,22.0,F,I,2017-10-12 08:40:45,2012-07-20 03:12:06,t
+,f,47.1277372262774,Sticky Rice in Lotus Leaf,12980,,F,R,2019-01-30 21:35:52,2014-10-27 08:19:37,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,146.0,"LOMA LINDA Redi-Burger, canned, unprepared",6074,16.0,F,I,2017-10-12 08:39:14,2012-07-20 03:10:43,f
+,f,10.3305785123967,Sabja Seeds with Water,20040,,,R,2018-02-12 06:18:03,2016-09-15 11:47:17,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,107.576012584719,Grilled Beetroot Capsicum Onion and Tomato Sandwich,29665,,,R,2017-10-12 08:52:59,2017-04-07 13:47:52,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,151.263511261369,Vietnamese Meatball Lettuce Wraps,41254,,,R,2017-10-12 08:57:53,2017-09-22 12:02:57,t
+,f,60.0,"Pasteurised Toned Milk, Aavin",52693,,,I,2018-03-22 11:44:08,2018-03-22 06:34:43,t
+,f,112.0,"Everyday Gourmet, Creamy Thai Chicken and Rice, Campbell's",52749,,,I,2018-03-23 17:44:50,2018-03-23 17:41:58,t
+,f,369.230769230769,"Protein Bar, Blueberry Cheesecake, Trekk",66024,,,PF,2019-02-14 13:11:32,2019-01-05 05:27:33,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,382.759914615118,Sugarless Oats and Fruit Cake,46508,,,R,2017-11-30 06:31:23,2017-11-27 10:05:05,t
+,f,446.0,"Raw Pumpkin Seeds, Agrophilia",67605,,,PF,2019-02-13 03:55:42,2019-02-13 03:52:15,t
+,f,186.966616750222,Cendol Jelly Mooncake,80108,,,R,2019-12-03 04:50:06,2019-09-20 05:52:20,t
+,f,113.972685349415,Dahi Pakodi ,301,,F,R,2018-06-10 02:12:07,2012-04-27 22:37:40,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,309.0,"Waffle, buttermilk, frozen, ready-to-heat, toasted",6940,18.0,F,I,2017-10-12 08:39:46,2012-07-20 03:11:21,f
+,f,14.2289744981009,Cold Cucumber Cream Soup,264,,B,R,2019-01-30 20:49:37,2012-06-30 20:34:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,136.828983588343,Oats Palak Parantha,30118,,,R,2017-10-12 08:53:14,2017-04-12 17:22:28,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,163.452502553626,Onion Tomato Cabbage Sandwich,36528,,,R,2017-10-12 08:56:01,2017-07-21 06:15:50,t
+,f,112.884615384615,Overnight Oats with Curd and Whey Protein,28140,,,R,2018-07-12 02:05:07,2017-03-18 12:19:10,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,183.22051867853696,Carrot Peas Pickle,36788,,,R,2017-10-12 08:56:07,2017-07-25 12:37:13,t
+,f,371.42857142857093,"Low Sodium 100% Whey Dietary Supplement, Triple Chocolate, Alpha Pro Nutrition",52304,,,I,2018-03-10 12:06:07,2018-03-10 11:59:48,t
+,f,468.75,"Rebisco Crackers with Whole Wheat, Rebisco",55837,,,I,2018-05-15 05:51:23,2018-05-15 05:45:57,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,108.0,"Chilli & Lime Sliced Fillets, Quorn",42519,,,I,2017-10-05 16:51:38,2017-10-05 16:43:37,t
+,f,165.037543675247,Stir Fried Tamarind Noodles,58002,,,R,2018-06-26 09:38:09,2018-06-13 08:05:55,t
+,f,70.8922177566679,Amrutabhanda Santula,69100,,,R,2019-03-15 10:40:02,2019-03-12 06:24:11,t
+,f,93.9808470526748,Dalia Chicken Biryani,78180,,,R,2019-09-02 12:30:06,2019-08-15 14:38:38,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,121.0,"Pork, cured, ham -- water added, rump, bone-in, separable lean only, heated, roasted",3859,10.0,F,I,2017-10-12 08:37:48,2012-07-20 03:09:06,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,164.0,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",5842,16.0,F,I,2017-10-12 08:39:06,2012-07-20 03:10:33,f
+,f,88.5020589300732,Sprouts Malt,36426,,,R,2018-01-31 05:32:49,2017-07-20 07:06:33,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,204.0,"Beef, round, eye of round, roast, separable lean and fat, trimmed to 1/8"" fat, select, cooked, roasted",5173,13.0,F,I,2017-10-12 08:38:41,2012-07-20 03:10:04,f
+,f,477.84544032186,Sugarfree Cashewnut Cookies,21125,,,R,2019-01-30 21:03:39,2016-10-09 07:43:38,t
+,f,107.895346111013,Oats Flaxseed and Almond Shake,36144,,,R,2018-03-26 15:07:07,2017-07-15 10:44:04,t
+,f,244.53267753672,Filipino Pork Empanada,48708,,,R,2018-01-09 05:16:10,2018-01-04 11:06:02,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,247.33861378103896,Methi Pyaz Pakoda,47024,,,R,2017-12-06 10:40:50,2017-12-04 14:54:00,t
+,f,57.5294117647059,Soya Milk with Almond Powder,48369,,,R,2018-01-09 14:49:51,2017-12-28 09:35:33,t
+,f,84.9637219746499,Tumis Sayur Campur isi Ayam,68753,,,R,2019-05-03 12:10:03,2019-03-02 10:32:44,t
+,f,425.081845238095,Salted Egg Yolk Cookies,64857,,,R,2019-01-24 11:50:07,2018-12-08 06:26:22,t
+,f,340.0,"Deluxe Burger, KFC [ID]",76215,,,RF,2019-07-19 01:27:21,2019-07-19 01:24:36,t
+,f,269.0,"Spicy Tuna, Mighty White",83659,,,PF,2019-11-14 10:22:24,2019-11-14 09:21:10,t
+,f,189.774406663875,Peas Carrot Mayo Salad,87934,,,R,2020-01-11 12:20:04,2020-01-10 07:37:54,t
+,f,49.0,"Fruit Tree Blackcurrant Aloe Drink, F&N",88769,,,PF,2020-01-20 12:14:40,2020-01-20 12:13:38,t
+,f,248.401317188729,Chana Dal Halwa,17161,,,R,2020-04-11 07:10:04,2016-06-14 05:57:19,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,290.0,"Chicken, broilers or fryers, wing, meat and skin, cooked, roasted",1964,5.0,F,I,2017-10-12 08:36:29,2012-07-20 03:07:45,f
+,f,86.0644025157233,Watermelon Feta Salad,14461,,,R,2019-12-22 03:30:04,2015-09-03 08:54:41,t
+,f,102.921358355675,Palm Custard,19241,,,R,2019-01-30 21:51:37,2016-08-25 09:38:01,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,259.350741110514,Lapta,33348,,,R,2017-10-12 08:54:50,2017-05-31 17:02:54,t
+,f,444.68101357904897,Hazelnut Cheesecake,32598,,,R,2019-01-30 21:12:41,2017-05-24 07:05:21,t
+,f,525.0,"Excellence Intense Orange Dark Chocolate, Lindt",20023,,,I,2017-09-27 13:40:52,2016-09-15 10:38:27,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,339.1,"Kesaria Thandai, Guruji",29787,,,I,2017-10-12 08:53:03,2017-04-10 06:46:40,t
+,f,49.7949477983071,Mushroom Soup with Pepper,43356,,,R,2019-01-30 22:35:01,2017-10-16 10:42:07,t
+,f,50.958386958387,Paprika Soup,48505,,,R,2019-01-30 22:45:10,2017-12-30 08:37:43,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,525.0,"Dark Chocolate, Lychee, Lindt Excellence",48116,,,I,2017-12-21 13:41:16,2017-12-21 13:39:04,t
+,f,188.23529411764696,"Overnight Oats with Coconut & Cardamom, Brekki",57699,,,I,2018-06-08 14:02:49,2018-06-08 13:57:13,t
+,f,129.9,"Tiffin Savoury Oats, Hyderabadi Pulao, ZAGO",54661,,,I,2018-04-26 13:04:07,2018-04-26 12:59:41,t
+,f,56.0,"Aloevera Pulp & Juice, 7 Fruit, Yoga Pulp",59235,,,I,2018-07-05 09:34:53,2018-07-05 09:30:41,t
+,f,563.0,"Tedhe Medhe, Achaari Masti, Bingo!",77333,,,PF,2019-08-02 06:47:38,2019-08-02 06:43:01,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,331.172905525847,Hoppers,12481,,F,R,2017-10-12 08:43:37,2014-08-21 04:02:31,t
+,f,98.3539685284454,Papaya Carrot Salad,26229,,,R,2019-01-30 22:06:06,2017-02-13 11:06:47,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,87.0,"Potatoes, boiled, cooked in skin, flesh, with salt",4605,11.0,F,I,2017-10-12 08:38:21,2012-07-20 03:09:38,f
+,f,38.8932120342077,Cucumber Carrot Radish and Moong Dal Salad,26490,,,R,2019-01-30 22:06:31,2017-02-16 13:49:13,t
+465b1efff1dda35f6d597ecfdbac002b,f,491.9,Delishus Cookies Nuts and Raisins,12134,,F,PF,,2014-05-29 18:32:38,t
+,f,1.82528889019719,Lemon Ginger Garlic Cinnamon Water,36119,,,R,2018-01-09 05:17:14,2017-07-15 08:55:36,t
+,f,183.41552231486,Alu Beans Mutligrain Bread Sandwich,40339,,,R,2019-04-20 10:00:02,2017-09-12 10:44:12,t
+,f,115.0,"Lite Labneh, Almarai",48222,,,I,2019-08-20 05:14:12,2017-12-23 10:40:30,t
+,f,141.176470588235,"Scrambled Egg, KFC [ID]",76208,,,RF,2019-07-19 00:57:12,2019-07-19 00:54:45,t
+,f,288.103380139578,Sempol Ayam,62763,,,R,2019-07-10 05:00:18,2018-10-08 15:26:14,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,574.5,"Chulbule, Tangy Tomato, Diamond",47990,,,I,2017-12-20 06:55:33,2017-12-20 06:52:31,t
+,f,247.0,"Cinnamon Sticks, Dry Fruit Hub",66721,,,PF,2019-01-19 07:30:49,2019-01-19 07:29:08,t
+,f,458.823529411765,"Instant Noodle, Mushroom Flavour, Koka Signature",60166,,,I,2018-07-25 06:33:50,2018-07-25 06:19:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,310.0,"Fast foods, cheeseburger triple, regular patty plain",7671,21.0,F,I,2017-10-12 08:40:33,2012-07-20 03:11:52,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,438.0,"Soup, bouillon cubes and granules, low sodium, dry",2690,6.0,F,I,2017-10-12 08:37:03,2012-07-20 03:08:16,t
+,f,113.640757909897,Pineapple Custard,26426,,,R,2019-01-30 22:06:24,2017-02-15 17:39:09,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,137.457181694608,Chana Idli,25005,,,R,2017-10-12 08:50:33,2017-01-21 13:47:59,t
+,f,290.118024265587,Dal Toast,21440,,,R,2019-01-30 21:04:00,2016-10-18 05:45:36,t
+,f,145.240678893436,Raw Banana and Curd Pachadi,26079,,,R,2018-09-12 13:32:08,2017-02-10 08:41:01,t
+,f,174.1019139551,Masoor Dal Badi ki Sabji,35591,,,R,2019-05-16 13:20:03,2017-07-06 13:55:38,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,233.333333333333,"Super Soft & Fine, Whole Meal White Bread, Enriched, Gardenia",43126,,,I,2017-10-12 12:17:45,2017-10-12 12:09:52,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,120.786377708978,Rice Flour Momo,45681,,,R,2017-11-16 06:42:46,2017-11-14 09:25:08,t
+,f,535.714285714286,"Flavor Twists Corn Chips, Honey BBQ, Fritos",66082,,,PF,2019-01-06 09:36:36,2019-01-06 09:33:33,t
+,f,96.3615960099751,Chana Sattu with Milk and Jaggery,54928,,,R,2018-07-25 12:25:07,2018-05-01 13:37:18,t
+,f,215.648344017094,Taro Pie,69052,,,R,2019-03-15 07:40:02,2019-03-11 07:05:44,t
+,f,295.0,"Vegetarian Achari Tikka, GoodDot",70508,,,PF,2019-04-15 14:31:13,2019-04-15 14:23:18,t
+,f,13.2352941176471,"Alertness Beverage, Red Berries, Nawgan",78658,,,PF,2019-09-19 14:58:32,2019-08-24 09:33:29,t
+,f,128.458469855832,Oyster Fritter,86236,,,R,2020-01-21 09:10:05,2019-12-13 01:32:30,t
+,f,68.0832972653945,Beerakaya Menthi Kura,92987,,,R,2020-03-12 14:10:07,2020-03-10 10:29:08,t
+,f,104.891362510322,Scrambled Eggs with Oysters,95667,,,R,2020-05-09 06:30:11,2020-04-18 10:54:59,t
+,f,93.6181811607678,Beef and Vegetable Curry,80428,,,R,2019-10-04 17:10:05,2019-09-25 11:32:33,t
+,f,433.333333333333,"Brain Booster Drink, OCOC",91810,,,PF,2020-03-22 17:04:10,2020-02-20 13:44:37,t
+,f,188.174653814825,Wheat Jaggery Pancake with Egg,95949,,,R,2020-05-29 06:00:02,2020-04-25 06:58:03,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,178.227866473149,Honey Pancake,19289,,,R,2017-10-12 08:47:22,2016-08-26 12:05:03,t
+,f,73.3445488600465,Ivy Gourd And Green Gram Dal,25168,,,R,2019-01-30 22:03:42,2017-01-25 07:27:52,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,63.0,"Infant formula, PBM PRODUCTS, ULTRA BRIGHT BEGINNINGS, ready-to-feed (formerly WYETH-AYERST)",1626,3.0,F,I,2017-10-12 08:36:14,2012-07-20 03:07:31,f
+,f,248.704875133267,Kushari,14167,,,R,2019-01-30 21:38:17,2015-07-15 08:26:30,t
+,f,359.052878690064,Masala Khakra,22865,,,R,2018-08-30 13:54:07,2016-11-28 07:34:35,t
+,f,81.3944811504081,French Vanilla Coffee,23001,,,R,2019-01-30 21:05:32,2016-12-01 07:16:32,t
+,f,109.150886180486,Egg Yogurt Gravy,42052,,,R,2019-01-30 22:32:51,2017-09-28 13:57:13,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,403.020751247702,"Lean Pea Protein Isolate, Unived",46745,,,I,2017-11-30 08:28:51,2017-11-30 08:23:43,t
+,f,34.9056655677257,Chickpea Rasam,48835,,,R,2019-01-30 22:45:35,2018-01-06 10:23:14,t
+,f,233.0,"Cassatta, Amul",52708,,,I,2018-03-23 07:05:52,2018-03-23 06:50:00,t
+,f,516.0,"Hulled Sesame Seeds, Dry Fruit Hub",66732,,,PF,2019-01-19 08:14:31,2019-01-19 08:11:35,t
+,f,126.666666666667,"Minute Khana Kadhi Pakoda, Haldiram's",69756,,,PF,2019-03-22 13:40:26,2019-03-22 13:35:44,t
+,f,224.75795297372096,"Grande Scrambler Burrito, Taco Bell",72985,,,RF,2019-05-29 05:40:03,2019-05-29 05:35:59,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,148.0,"Mollusks, clam, mixed species, cooked, moist heat",5691,15.0,F,I,2017-10-12 08:39:00,2012-07-20 03:10:26,f
+,f,282.608695652174,"Spicy Crispy Chicken Drumstick, KFC [US]",36424,,,I,2017-07-20 07:06:11,2017-07-20 06:58:05,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,236.364361702128,Onion Stuffed Bajra Roti,18756,,,R,2017-10-12 08:47:04,2016-08-05 12:45:59,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,400.0,MuscleBlaze Whey Protein Chocolate Flavor,18113,,,I,2017-10-12 08:46:43,2016-07-20 11:06:31,t
+,f,87.6642335766423,Potato Capsicum Soyabean Subzi,13608,,F,R,2019-01-30 21:37:15,2015-03-04 11:04:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,116.173706572775,Kesar Mango Mastani,39615,,,R,2017-10-12 08:57:16,2017-09-02 14:00:08,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,414.70588235294093,"Weight Gainer, Healthvit",29643,,,I,2017-04-07 11:32:32,2017-04-07 10:44:07,t
+,f,397.575757575758,"Animal Mass, Vanilla, Universal Nutrition",50560,,,I,2018-02-14 09:11:17,2018-02-14 07:45:09,t
+,f,113.262053854963,White Rice with Pigeon Pea,48724,,,R,2018-01-11 04:55:49,2018-01-04 12:05:13,t
+,f,140.0,"Real Good Fresh Chicken Breast Boneless, Godrej Tyson",63935,,,PF,2018-11-08 16:48:42,2018-11-08 11:03:18,t
+,f,259.12454891935494,Meat Stuffed Potato,63677,,,R,2019-02-06 07:00:02,2018-11-02 05:39:31,t
+,f,112.041603716926,Chicken Jareesh,51187,,,R,2018-02-24 06:20:44,2018-02-20 09:31:10,t
+,f,446.0,"Kabi Bite Diskettes, Fresenius Kabi",61390,,,I,2018-08-22 09:24:59,2018-08-22 09:13:14,t
+,f,428.57142857142895,"Chocolate Parfait Candy, Nips",85337,,,PF,2019-12-03 03:12:33,2019-12-03 03:10:46,t
+,f,67.1215071710168,Vellarikka Erissery,28764,,,R,2020-02-01 12:50:04,2017-03-27 17:34:00,t
+,f,239.45118949959,Rava Bellam Bobbatlu,94307,,,R,2020-04-02 09:20:07,2020-03-27 05:27:49,t
+,f,482.35294117647106,"Mi Goreng, Sambal Matah, Indomie",75359,,,PF,2019-07-05 03:27:08,2019-07-05 03:25:11,t
+,f,318.798165137615,Pilau Masala,89110,,,R,2020-01-23 04:10:04,2020-01-23 03:25:39,t
+,f,356.2,"Fresho Signature Dehydrated Candied Fruit, Mango, Bigbasket",94274,,,PF,2020-03-26 11:23:01,2020-03-26 11:20:06,t
+,f,51.5768200879099,Tandulachi Kaneri,97205,,,R,2020-05-26 08:40:02,2020-05-25 23:51:38,t
+,f,397.0,"Sugar Sliced Cuttlefish, Delyco",86700,,,PF,2019-12-20 06:34:48,2019-12-20 06:29:36,t
+,f,220.638111508572,Tofu Onion Sandwich without Oil,96815,,,R,2020-05-14 06:20:03,2020-05-12 07:36:31,t
+,f,113.101187818166,Boondi Anar Raita,80337,,,R,2019-10-30 09:00:07,2019-09-24 09:11:23,t
+,f,59.3705693398316,Tomato Egg Chutney,94085,,,R,2020-03-25 11:20:06,2020-03-24 12:30:39,t
+,f,196.95525192812096,Penne Paprika Pasta,72628,,,R,2019-06-25 11:40:03,2019-05-23 07:59:54,t
+,f,242.01995733075296,Bakso Campur,86461,,,R,2020-01-15 13:20:09,2019-12-17 08:39:30,t
+,f,114.0,"Three Grain Raspberry Porridge, Upbeat",91573,,,PF,2020-02-18 05:30:16,2020-02-18 05:24:49,t
+,f,257.142857142857,"Spicy Chipotle Chicken Wrap, A&W",95012,,,RF,2020-04-06 01:21:01,2020-04-06 01:16:29,t
+,f,176.023672718915,Cheese Stuffed Burger,72285,,,R,2019-06-24 10:30:02,2019-05-17 08:37:01,t
+,f,141.376261853778,Banana Nut Overnight Oats,88015,,,R,2020-01-13 10:50:05,2020-01-11 06:03:17,t
+,f,140.454537699502,Pepper Garlic Rice,90987,,,R,2020-02-17 08:10:07,2020-02-10 23:44:35,t
+,f,132.865743691705,Fried Fish Curry,94629,,,R,2020-04-03 07:00:12,2020-03-31 08:45:56,t
+,f,86.0277113069097,Wanton Mee Soup,63592,,,R,2020-05-21 08:35:39,2018-10-31 02:50:27,t
+,f,528.0,"Snac Lite! Lite Murmura, Haldiram's",85841,,,PF,2019-12-09 06:10:15,2019-12-09 06:04:35,t
+,f,529.411764705882,"Guilt Free Chocolate, Original, Jojo's",91168,,,PF,2020-02-12 04:40:53,2020-02-12 04:30:19,t
+,f,72.492281396561,Shaam Savera,39516,,,R,2020-04-06 06:20:07,2017-09-01 16:48:51,t
+,f,163.379122554786,Sooji Gajar Cheela,85629,,,R,2019-12-07 09:40:03,2019-12-05 10:13:44,t
+,f,138.941802118626,Keto Pesto Chicken Zucchini Pasta,88902,,,R,2020-01-22 09:20:11,2020-01-21 09:44:27,t
+,f,66.2806739028032,Dondakaya Senagapappu Kura,96460,,,R,2020-05-08 04:30:07,2020-05-05 11:08:31,t
+,f,360.0,"Skimmed Milk Powder, Hatsun",71057,,,PF,2019-04-26 07:04:24,2019-04-26 07:02:57,t
+,f,403.508771929825,"Protein Crisp Bar, Mint Chocolate Chip, BSN",95387,,,PF,2020-04-11 09:31:52,2020-04-11 09:10:49,t
+,f,375.0,"Pan Mee, Thin, INA",78012,,,PF,2019-08-13 09:40:48,2019-08-13 09:23:47,t
+,f,95.2503031053756,Red Quinoa Sweet Potato Coconut Soup,89601,,,R,2020-02-07 08:40:06,2020-01-29 05:51:21,t
+,f,593.75,"Peanut Butter, Crunchy, Daisy",95809,,,PF,2020-05-11 12:05:46,2020-04-23 05:02:26,t
+,f,486.493097736057,Chocolate Coconut Ball,73693,,,R,2019-06-10 07:50:05,2019-06-08 10:38:44,t
+,f,355.249071510568,Eggless Wheat Strawberry Cake,90490,,,R,2020-02-06 16:30:06,2020-02-06 05:28:05,t
+,f,241.533492505637,Rava Bobbatlu,94304,,,R,2020-04-02 09:20:07,2020-03-27 05:17:28,t
+,f,96.0782635722056,Stir-fried Pork and Mushroom,74420,,,R,2020-06-04 02:30:03,2019-06-20 19:00:57,t
+,f,220.12,"Tropical Mango Snow Ball, Shinzuku",97640,,,PF,2020-06-09 06:29:33,2020-06-09 05:58:22,t
+,f,76.3416716117911,Traditional Sarawak Laksa,60441,,,R,2020-06-18 14:10:02,2018-07-31 09:36:58,t
+,f,350.0,"Organic Barley Flour, Food to Live",98154,,,PF,2020-06-23 19:12:47,2020-06-23 16:37:24,t
+,f,40.7033492822966,Tea with Jaggery,10783,,F,R,2020-07-02 18:50:01,2013-09-19 06:12:26,t
+,f,288.054681520096,Tiramisu Gelato,73686,,,R,2020-07-14 02:10:06,2019-06-08 09:37:55,t
+,f,528.2027,"Dark Chocolate, 62% Cacao, Whittaker's",98891,,,PF,2020-07-20 15:06:33,2020-07-20 15:02:32,t
+,f,544.0,"Mint Truffle Chocolate Bar, Thornton's",98996,,,PF,2020-07-28 15:48:04,2020-07-24 09:01:23,t
+,f,140.682840758712,Hati Lembu Goreng Kunyit Pedas,98647,,,R,2020-08-06 01:10:05,2020-07-10 17:02:15,t
+,f,111.8573258123,Chicken Keema Pulao,86341,,,R,2020-08-11 17:50:05,2019-12-14 12:15:55,t
+,f,574.0,Pumpkin seed,697,,F,I,2020-08-18 14:02:05,2012-07-20 03:06:56,t
+,f,0.0,Six Pack Sleep,13368,,F,I,2020-08-27 19:08:33,2015-01-31 10:22:14,t
+,f,290.5973831757,Gluten Free Sugar Free Banana Cake,83192,,,R,2020-09-04 14:10:04,2019-11-08 05:24:43,t
+,f,537.426443202979,Khoa Pinni,100591,,,R,2020-09-11 05:10:06,2020-09-10 13:49:20,t
+,f,387.0,"Impact Whey Protein Milk Tea Blend, Myprotein",96536,,,PF,2020-09-16 11:27:19,2020-05-06 12:04:01,t
+,f,340.0,"Dried Banana Blossoms, Aling Conching",100721,,,PF,2020-09-15 10:09:02,2020-09-15 10:06:10,t
+,f,86.0,"Corn, sweet, white, raw",4670,11.0,F,I,2017-09-27 13:38:49,2012-07-20 03:09:41,t
+,f,114.903759398496,Chinese Dragon Potato,12987,,F,R,2019-01-30 21:35:53,2014-10-29 05:08:06,t
+,f,21.7374301675978,Coriander Tomato Salad,19997,,,R,2019-01-30 21:53:02,2016-09-15 07:19:13,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,18.959135151199895,Tori Soup,34681,,,R,2017-10-12 08:55:20,2017-06-19 12:39:50,t
+,f,123.446940663407,Mahi Mahi Grilled,22363,,,R,2018-05-17 12:36:07,2016-11-13 19:35:39,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,163.389830508475,Fufu,34636,,,I,2017-06-17 09:05:20,2017-06-17 09:02:43,t
+,f,129.619400576079,Japanese Fried Rice,40623,,,R,2019-01-30 22:30:46,2017-09-16 04:54:20,t
+,f,275.850193715024,Vegan Flaxseed Paleo Tortilla,57808,,,R,2019-02-21 14:20:05,2018-06-11 10:40:16,t
+,f,120.672576177285,Ajwain Fried Fish,56151,,,R,2018-05-23 08:07:06,2018-05-19 16:41:30,t
+,f,448.27586206896495,"Chocolate Hazelnut Croissant, Starbucks",52206,,,I,2018-03-08 10:40:33,2018-03-08 10:36:32,t
+,f,103.366623352515,"Orange Pom Pom Salad, Healthie",58854,,,R,2018-07-07 08:57:07,2018-06-29 14:29:08,t
+,f,446.153846153846,"Noodle Soup Bone Narrow, Arirang",76772,,,PF,2019-07-26 03:06:24,2019-07-26 02:59:01,t
+,f,156.039603960396,Stuffed Bitter Gourd with Fish Paste,79455,,,R,2019-09-11 14:20:12,2019-09-10 06:14:32,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,445.0,"Snacks, tortilla chips, nacho-flavor, reduced fat",7311,23.0,F,I,2017-10-12 08:40:18,2012-07-20 03:11:37,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,100.0,"Potatoes, microwaved, cooked in skin, flesh, with salt",4609,11.0,F,I,2017-10-12 08:38:21,2012-07-20 03:09:39,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,26.0,Giria sag,1021,,F,I,2017-10-12 08:35:47,2012-07-20 03:07:06,t
+f34338b7fd1b147eb297fbe99dcb3c9e,f,37.5,"Minute Maid, Berry Punch Flavored Drink ",10073,,F,PF,,2013-02-10 13:34:00,t
+,f,163.169142834883,Beet Upma,34832,,,R,2019-01-30 22:20:37,2017-06-22 08:38:02,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,52.0,"2% Reduced Fat Milk, Farmers Choice Dairy",38541,,,I,2017-08-17 05:49:56,2017-08-17 05:48:27,t
+,f,372.093023255814,"Maple & Brown Sugar Instant Oatmeal,  Great Value",39449,,,I,2017-09-01 05:35:46,2017-09-01 05:29:17,t
+,f,115.402760736196,Ciulama,49294,,,R,2018-01-20 08:56:27,2018-01-17 10:26:59,t
+,f,99.7492861731744,Spanish Hot Chocolate,61316,,,R,2018-09-19 13:10:07,2018-08-21 09:55:27,t
+,f,34.9721699935608,Chayote Soup,57902,,,R,2019-06-06 17:20:02,2018-06-12 09:11:30,t
+,f,166.701575837163,Coconut Milk Strawberry Mousse,68212,,,R,2019-03-12 12:30:04,2019-02-21 08:05:30,t
+,f,120.507394705819,Roasted Vegetable Fettuccine Pasta,68691,,,R,2019-04-10 09:20:02,2019-03-01 10:59:15,t
+,f,89.0352087381898,Kalara Alu Basera,61877,,,R,2019-01-30 23:02:47,2018-09-07 10:24:28,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,127.0,"Pork, fresh, variety meats and by-products, brain, raw",3731,10.0,F,I,2017-10-12 08:37:43,2012-07-20 03:09:01,f
+,f,262.0,Chinese Sausage,24905,,,I,2017-10-12 08:33:52,2017-01-20 08:34:14,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,424.0,"ARCHWAY Home Style Cookies, Reduced Fat Ginger Snaps",6909,18.0,F,I,2017-10-12 08:39:44,2012-07-20 03:11:20,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,219.0,"WORTHINGTON Super Links, canned, unprepared",6086,16.0,F,I,2017-10-12 08:39:15,2012-07-20 03:10:43,f
+,f,93.6587640886125,Bamboo Shoot Fry,10035,,F,R,2019-07-24 07:20:03,2013-02-09 00:22:17,t
+,f,246.0,"Cream, Fresh, Amul",15452,,,I,2017-09-27 13:40:38,2015-12-10 07:17:17,t
+,f,58.1283817019184,Tossed Green Salad with Cherry Tomato Vinaigrette Dressing and Pumpkin Seed,32458,,,R,2019-01-30 22:16:46,2017-05-09 18:27:08,t
+,f,117.713483279781,Irani Chicken,42839,,,R,2019-01-30 22:34:11,2017-10-10 07:42:12,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,18.317535545023695,Cucumber Juice with Sugar,47754,,,R,2017-12-19 05:29:27,2017-12-15 17:38:57,t
+,f,103.026477349775,Pescado Asado,52677,,,R,2018-03-26 15:06:11,2018-03-21 13:33:53,t
+,f,52.0,"Kokum Phool, Dry Fruit Hub",66736,,,PF,2019-01-19 08:31:29,2019-01-19 08:26:09,t
+,f,65.8823079862438,Sorakkai Mor Kuzhambu,80271,,,R,2019-10-01 06:20:06,2019-09-23 09:14:12,t
+,f,409.583858019031,Almond Toast,73279,,,R,2019-07-04 10:20:02,2019-06-02 09:20:46,t
+,f,114.047834683334,Cherry Tomato Confit,69207,,,R,2019-04-10 10:50:04,2019-03-12 11:03:16,t
+,f,119.538293536566,Aloo Rice,13077,,F,R,2019-01-30 21:36:05,2014-11-15 05:11:39,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,158.238267445775,Sizzling Potatoes in Cheese Sauce,10847,,F,R,2017-10-12 08:42:20,2013-09-29 07:20:43,t
+,f,345.699236027342,Multigrain Khakhra,18214,,,R,2018-08-27 13:06:07,2016-07-22 04:38:47,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,17.3972041497417,Jeera Ginger Lemon and Honey Water,26107,,,R,2017-10-12 08:51:12,2017-02-10 09:55:59,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,300.0,"Uttappam, MTR",22601,,,I,2017-10-12 08:49:10,2016-11-19 15:24:50,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,41.8796794244411,Veg Mutton Soup,40839,,,R,2017-10-12 08:57:44,2017-09-19 04:14:08,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,169.466055341055,Dudhi Bhopalyache Dhirade,43404,,,R,2017-10-24 05:19:37,2017-10-16 12:57:31,t
+,f,88.4610781541008,Zucchini Kasuri Methi Subji,46841,,,R,2019-01-30 22:41:50,2017-12-01 10:00:50,t
+,f,197.182663529412,Braised Yuba Knot,67936,,,R,2019-03-07 15:30:03,2019-02-18 06:12:52,t
+,f,93.3333333333333,"Whole Milk Yogurt, Peach, Dannon",54946,,,I,2018-05-02 03:49:36,2018-05-02 03:44:35,t
+,f,375.0,"Lean Body Protein Bar, Cookie Dough, Labrada",68498,,,PF,2019-02-26 09:47:01,2019-02-26 09:44:30,t
+,f,184.23429067839,Turkey in Cream Sauce,72543,,,R,2019-12-13 07:40:14,2019-05-22 08:53:59,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,33.0,"CAMPBELL Soup Company, CAMPBELL'S Fat Free Turkey Gravy",2432,6.0,F,I,2017-10-12 08:36:49,2012-07-20 03:08:06,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,224.0,"Beef, chuck, arm pot roast, separable lean only, trimmed to 1/8"" fat, choice, cooked, braised",8389,13.0,F,I,2017-10-12 08:40:59,2012-07-20 03:12:23,f
+,f,33.1166869248133,Beetroot Rasam,26684,,,R,2019-01-30 22:06:50,2017-02-20 16:04:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,309.0,"Dates Deseeded, Lion",15751,,,I,2017-09-27 13:40:41,2016-01-22 12:39:40,t
+,f,69.4052904368141,Lehsun Patta Aloo Sabji,27182,,,R,2019-01-30 22:07:51,2017-03-04 06:51:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,375.0,"Rice Cakes, Unsalted, Landau",40198,,,I,2017-09-09 13:41:55,2017-09-09 13:40:14,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,83.21695790445689,Vietnamese Fried Cabbage with Tofu and Mushroom,41332,,,R,2017-10-12 08:57:55,2017-09-23 10:57:32,t
+,f,91.0996180161014,Potato Momo,52599,,,R,2018-05-02 05:56:29,2018-03-20 10:07:55,t
+,f,115.591146130839,Ying Yong Noodles,62879,,,R,2019-11-14 03:20:26,2018-10-11 08:42:33,t
+,f,103.874256944004,Egyptian Mashed Potatoes,66410,,,R,2019-01-13 11:30:02,2019-01-11 17:51:16,t
+,f,72.9615974904289,Broccoli and Mushroom Brown Rice,76731,,,R,2019-08-02 13:50:07,2019-07-25 12:55:28,t
+,f,406.666666666667,"Li'l Sin Protein Peanut Brownie (with Whey), Eat.fitfit",80211,,,PF,2019-09-21 09:10:43,2019-09-21 09:07:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,23.0,"Cress, garden, cooked, boiled, drained, without salt",4117,11.0,F,I,2017-10-12 08:38:02,2012-07-20 03:09:17,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,247.0,"Pork, fresh, loin, country-style ribs, separable lean only, cooked, braised",3819,10.0,F,I,2017-10-12 08:37:47,2012-07-20 03:09:05,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,102.777777777778,"Muesli, No Added Sugar, Kellogg's with Double Toned Milk, Go Milk",31839,,,R,2017-12-16 05:41:38,2017-05-02 07:22:18,t
+,f,151.336317973357,Creamy mushroom and pine nut pasta,13952,,,R,2019-01-30 21:37:53,2015-06-10 08:37:10,t
+,f,105.672499788655,"Hot Chocolate, Starbucks",21248,,,I,2019-01-09 07:28:49,2016-10-12 04:32:13,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,57.532,Honey with Onion Juice,28849,,,R,2017-10-12 08:52:37,2017-03-28 20:44:24,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,141.123506937099,Soya Vegetable Kebab,39318,,,R,2017-10-12 08:57:10,2017-08-30 17:17:58,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,122.314848911513,Chicken Wild Mushroom Rice,43372,,,R,2017-10-24 05:19:22,2017-10-16 11:09:54,t
+,f,132.910864402099,Tom Yam Siakap,75429,,,R,2019-07-10 04:00:04,2019-07-05 11:40:51,t
+,f,332.943526966162,Spicy Basil Dip,69307,,,R,2019-03-14 06:50:03,2019-03-14 06:10:50,t
+,f,325.57244592786,Persian Love Cake,56381,,,R,2018-05-25 11:37:07,2018-05-23 10:44:25,t
+,f,330.253040032791,Mooli Poori,51296,,,R,2018-02-24 06:21:29,2018-02-21 14:36:09,t
+,f,428.271912987844,Oreo Chocolate Cake,79713,,,R,2019-11-06 02:40:07,2019-09-13 09:35:29,t
+,f,51.934739239711,Pumpkin curry  ,70,,F,R,2019-12-07 11:30:04,2012-09-25 10:06:14,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,61.0,"Kiwifruit, green, raw",3445,9.0,F,I,2017-10-12 08:37:31,2012-07-20 03:08:48,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,27.0,"Alcoholic beverage, beer, light, MICHELOB ULTRA",5272,14.0,F,I,2017-10-12 08:38:45,2012-07-20 03:10:08,f
+,f,203.593071626813,White Bread Egg Sandwich,24576,,,R,2019-01-30 21:06:58,2017-01-12 06:17:50,t
+,f,30.9605598673292,Cucumber Green Gram Soup,39885,,,R,2019-01-30 22:29:38,2017-09-06 08:53:43,t
+,f,48.5838048090523,Karele Ka Bhurta,20017,,,R,2019-01-30 21:53:07,2016-09-15 10:25:06,t
+,f,121.410899204449,Soya Beetroot Cutlet,29435,,,R,2019-01-30 21:10:27,2017-04-05 07:47:34,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,22.5352112676056,"Coconut Water, Pret",45756,,,I,2017-11-14 13:38:15,2017-11-14 13:36:15,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,191.035079795242,Sweet Potato Chickpea Sandwich,44060,,,R,2017-10-27 05:28:58,2017-10-25 09:19:01,t
+,f,547.0,"MAXX Potato Chips, Hot 'N' Sour Punch, Lay's",61692,,,PF,2018-09-04 08:03:56,2018-09-04 08:00:08,t
+,f,121.855406782128,Thai Kumara Salad,53765,,,R,2018-04-18 07:13:44,2018-04-11 17:47:04,t
+,f,265.151697915301,Bacon Pancake,73002,,,R,2019-06-26 14:30:06,2019-05-29 07:14:40,t
+,f,106.915102040816,Bendakaya Chintakaya Pulusu,80174,,,R,2019-10-03 16:40:04,2019-09-20 14:43:16,t
+,f,197.201350363394,Pisang Goreng Madu,75928,,,R,2019-07-20 13:50:05,2019-07-16 01:15:32,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,33.0,"Soup, scotch broth, canned, prepared with equal volume water",2550,6.0,F,I,2017-10-12 08:36:54,2012-07-20 03:08:10,f
+,f,80.85037325013478,Horsegram Dal Sambhar,23878,,,R,2019-01-30 22:00:58,2016-12-21 06:10:03,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,130.0,"Beef, chuck for stew, separable lean and fat, choice, raw",8116,13.0,F,I,2017-10-12 08:40:49,2012-07-20 03:12:12,f
+,f,218.370342871972,Chicken Potato Cutlet,24316,,,R,2019-10-17 12:30:04,2017-01-03 11:00:49,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,293.062594572783,Parwal Chips,22734,,,R,2017-10-12 08:49:15,2016-11-23 08:21:42,t
+,f,108.980456331823,Phool Makahana Curry,25615,,,R,2019-01-30 22:04:41,2017-02-03 09:24:15,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,359.0,"Penne Rigate, Barilla",38507,,,I,2017-08-22 16:18:41,2017-08-16 14:57:27,t
+,f,62.4650977996807,Banana Spinach Raisin and Wheatgrass Smoothie,48086,,,R,2019-04-16 06:10:02,2017-12-21 09:29:30,t
+,f,467.0,"Pink City Granola, The Nibble Box",62486,,,PF,2018-09-29 11:40:16,2018-09-29 11:36:29,t
+,f,84.2855205821788,Beef Ramen,50421,,,R,2018-02-14 06:57:55,2018-02-12 12:02:29,t
+,f,352.45466477571,White Forest Cake,57123,,,R,2018-08-18 12:30:07,2018-05-31 16:01:48,t
+,f,85.1960479322709,Hungarian Mushroom Soup,67480,,,R,2019-02-27 03:00:03,2019-02-11 07:16:53,t
+,f,66.6666666666667,"Tiffin Cake, Vanilla Flavored, Anmol",75290,,,PF,2019-07-26 03:57:17,2019-07-04 05:49:24,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,107.0,"Pork, cured, ham and water product, rump, bone-in, separable lean only, unheated",3881,10.0,F,I,2017-10-12 08:37:49,2012-07-20 03:09:07,f
+,f,68.3222209580157,Foxtail Millet Khichadi,15355,,,R,2019-01-30 21:43:11,2015-11-29 06:37:20,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,365.0,Women's Horlicks,16124,,,I,2017-10-12 08:45:31,2016-03-21 11:25:24,t
+,f,49.9436597365498,Kara Kuzhambu,13103,,F,R,2019-02-15 05:30:03,2014-11-22 06:27:02,t
+,f,121.400567709589,Chola Muri,34559,,,R,2019-03-26 04:50:03,2017-06-16 09:28:18,t
+,f,90.2889583874241,Boiled Brinjal with Bamboo Shoots,33318,,,R,2019-01-30 22:18:20,2017-05-31 12:33:09,t
+,f,90.0171023930705,Mogem Curry,35595,,,R,2019-01-30 22:22:01,2017-07-06 14:53:24,t
+,f,8.40060240963856,Kefir Cocktail,49233,,,R,2018-01-18 06:24:27,2018-01-16 17:12:17,t
+,f,62.9043389043389,Potato Tomato and Pork Stew,52800,,,R,2018-03-28 07:00:15,2018-03-25 06:37:49,t
+,f,53.0498444354673,Sprouted Green Gram Kuruma,55350,,,R,2019-01-30 22:53:08,2018-05-07 06:27:17,t
+,f,204.17,"Fruit Ice Creams, Chickoo, Natural",54282,,,I,2018-04-21 04:55:20,2018-04-21 04:50:40,t
+,f,60.0,"Protein + Unsweetened Yogurt, Plain, Anchor",62339,,,PF,2018-09-21 12:28:00,2018-09-21 12:21:22,t
+,f,243.243243243243,"Peppermint Stick Ice Cream, Brigham's",70057,,,PF,2019-04-02 10:53:35,2019-04-02 10:50:44,t
+,f,451.0,"Hunter’s Gourmet Baked PretzOs, Honey & Mustard, Hunter Foods",86354,,,PF,2019-12-15 23:58:51,2019-12-15 23:54:49,t
+,f,123.711756025578,Prawn and Spinach Spaghetti,85656,,,R,2020-01-21 14:50:05,2019-12-05 11:44:08,t
+,f,99.56818530449459,Mee Suah Soup,65861,,,R,2020-03-16 13:10:06,2019-01-01 12:00:45,t
+,f,380.0,"Sos Chili, Sweet & Spicy, Lingham's",95814,,,PF,2020-04-23 06:05:15,2020-04-23 05:56:51,t
+,f,95.6937269372694,milk with horlicks,11738,,F,R,2019-11-15 09:20:01,2014-02-21 05:08:12,t
+,f,248.607597051779,Jalapeno Chilli Naan,39892,,,R,2019-01-30 21:15:17,2017-09-06 09:17:31,t
+,f,136.365122615804,Mirchi-ka-salan    ,55,,F,R,2019-01-30 21:23:07,2012-10-01 15:32:56,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,388.0,"Cereals ready-to-eat, FAMILIA",8891,8.0,F,I,2017-10-12 08:41:18,2012-07-20 03:12:45,f
+,f,48.834585728514895,Tamatar ki Kadhi,20049,,,R,2019-01-30 21:53:10,2016-09-15 12:53:24,t
+,f,289.987654320988,Brown Bread Butter and Cheese Toast,28567,,,R,2018-07-17 02:01:07,2017-03-25 09:11:53,t
+,f,146.472987927132,Spicy Veg Noodles,39317,,,R,2019-01-30 22:28:42,2017-08-30 17:14:36,t
+,f,112.240944118849,Alu Soyabean Shimla Mirch Sabji,41603,,,R,2019-01-30 22:32:16,2017-09-25 16:08:19,t
+,f,83.0,"Deliciously Smooth Low Fat Yogurt, Madagascan Vanilla, Waitrose",51965,,,I,2018-03-04 16:20:12,2018-03-04 16:12:49,t
+,f,218.710595376193,Paruppu Bonda,54495,,,R,2018-04-27 10:18:42,2018-04-24 10:05:58,t
+,f,132.398700197796,Turkish Pilaf with Vermicelli,57726,,,R,2019-01-30 22:56:58,2018-06-08 15:47:00,t
+,f,32.258064516129,"Pro Performance AMP Gold Series Ultra Rush, Fruit Punch, GNC",72659,,,PF,2019-05-23 14:52:52,2019-05-23 14:42:58,t
+,f,171.390976959712,Nungu Payasam,78490,,,R,2019-10-18 16:50:06,2019-08-20 08:59:03,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,372.0,"Cereals ready-to-eat, KELLOGG, KELLOGG'S FROOT LOOPS",2942,8.0,F,I,2017-10-12 08:37:13,2012-07-20 03:08:27,f
+,f,317.0,Dates dried,746,,F,I,2017-09-27 13:35:01,2012-07-20 03:06:57,t
+,f,361.0,"Spaghetti, Quaker",15826,,,I,2017-09-27 13:40:41,2016-01-28 13:51:27,t
+,f,70.8467899771205,Carrot Pachadi,9156,,F,R,2019-01-30 21:25:33,2012-08-04 14:41:14,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,310.0,Longanisa Sausage,16992,,,I,2017-10-12 08:46:04,2016-06-02 08:44:40,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,237.272727272727,"Belgian Chocolate Ice Cream Stick, London Dairy",35867,,,I,2017-08-11 08:04:22,2017-07-12 10:21:05,t
+,f,83.2690271343481,Peri Peri Tofu,37179,,,R,2019-01-30 22:24:52,2017-08-02 11:33:01,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,83.0411311053984,Salad Sandwich,42990,,,R,2017-10-12 08:58:35,2017-10-11 11:54:07,t
+,f,321.0,"Nutty Bar Ice Cream Bar, Hangyo",67164,,,PF,2019-02-02 09:22:10,2019-02-02 09:15:50,t
+,f,117.393015125774,Chicken Salad with Egg,58410,,,R,2019-05-03 08:10:02,2018-06-19 10:44:56,t
+,f,166.652843601896,Stir Fried Mee Tai Mak,62730,,,R,2019-02-21 13:30:03,2018-10-08 11:00:05,t
+,f,69.5251200686106,Raw Papaya Coconut Curry,68500,,,R,2019-04-23 06:00:07,2019-02-26 10:04:33,t
+,f,177.844489153473,Dahi Wali Chana Dal,78890,,,R,2019-09-06 09:50:07,2019-08-31 12:18:21,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,179.0,"Turkey, young tom, back, meat and skin, raw",2130,5.0,F,I,2017-10-12 08:36:36,2012-07-20 03:07:52,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,99.21743422895459,Roasted Black Chana With Onion Tomato and Lemon,35850,,,R,2017-10-12 08:55:43,2017-07-12 07:43:22,t
+,f,11.6799836934366,Strawberry Cocktail,20515,,,R,2019-01-30 21:03:08,2016-09-27 15:16:11,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,380.0,"Drinking Chocolate, Weikfield",31602,,,I,2017-05-04 13:13:18,2017-04-29 11:25:25,t
+,f,225.223399049139,Masala Oats with Garlic Bread,28114,,,R,2019-01-30 21:09:48,2017-03-17 19:01:30,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,82.50681198910078,Tea with Coconut Milk,31756,,,R,2017-10-12 08:54:08,2017-04-30 13:11:01,t
+,f,152.941176470588,"6' Hara Bhara Kebab Sandwich, Subway",49752,,,I,2018-01-26 03:46:10,2018-01-26 03:43:50,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,148.156669835889,Miso Chicken  Drumsticks with Vegatables,45998,,,R,2017-11-23 05:45:44,2017-11-17 10:11:45,t
+,f,438.11,"Nutty Trail Mix, FreshMenu",58039,,,I,2018-06-13 12:43:09,2018-06-13 12:32:40,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,176.62,"Italian Salad, Green Chick Shop",43427,,,I,2017-10-16 15:48:21,2017-10-16 15:47:04,t
+,f,394.473484848485,Cruffin,64444,,,R,2018-12-17 08:35:07,2018-11-23 05:17:26,t
+,f,238.05899443765696,Cabbage 65,72920,,,R,2019-06-21 14:00:03,2019-05-28 07:07:36,t
+,f,137.345675400496,Chipotle Chicken Guacamole Grain Bowl,75972,,,R,2019-08-08 05:30:06,2019-07-16 06:31:09,t
+,f,518.0,"Healthy Bites Multi Millet Cookies, Bliss Tree",88541,,,PF,2020-01-17 05:22:09,2020-01-17 05:17:39,t
+,f,122.380641961312,Opor Ayam,55962,,,R,2020-03-07 03:30:10,2018-05-16 16:07:02,t
+,f,52.0,"Essattovite Men Multivitamin & Multimineral Supplement with Ashwagandha and Tribulus, Essatto",63214,,,PF,2018-10-17 14:17:28,2018-10-17 14:07:59,t
+,f,450.0,"Energy Bites, Almond, Nomz",82845,,,PF,2019-11-04 01:21:06,2019-11-04 00:56:34,t
+,f,271.461139896373,Kada Prasad,93806,,,R,2020-03-21 10:30:07,2020-03-21 07:32:22,t
+,f,300.0,"Processed Filled Cheese Spread, Eden",97128,,,PF,2020-05-22 16:04:35,2020-05-21 17:16:32,t
+,f,233.325496781416,Bellam Burelu,15430,,,R,2019-01-30 20:57:49,2015-12-08 10:57:55,t
+,f,149.481535515638,Akoori,10149,,F,R,2018-07-28 01:50:07,2013-02-18 16:00:32,t
+,f,58.575298716271696,Aloo Mushroom,15240,,,R,2019-02-25 13:00:04,2015-11-17 13:53:48,t
+,f,97.4697603520492,Bharli Tondli,31129,,,R,2019-01-30 22:14:07,2017-04-25 09:46:35,t
+,f,360.897435897436,coconut ice cream,12228,,F,R,2019-12-31 06:00:02,2014-06-23 17:17:29,t
+,f,197.939640344019,Ladyfish Fry,27180,,,R,2018-05-02 05:56:08,2017-03-04 05:47:03,t
+,f,123.314377796681,Multigrain Bread Sandwich with Boiled Vegetable,41354,,,R,2019-02-11 12:00:05,2017-09-23 12:33:40,t
+,f,370.967741935484,"Muscle Mass Gainer, Labrada",51069,,,I,2018-02-18 11:30:04,2018-02-18 11:18:28,t
+,f,227.333333333333,"Steak & Eggs, Kudu",52832,,,I,2018-03-26 17:43:02,2018-03-26 17:39:06,t
+,f,323.0,"Organic Soybean Pasta, Spaghetti, Explore Asian",63938,,,PF,2018-11-08 11:34:26,2018-11-08 11:28:22,t
+,f,73.4743843938111,Chicken Cabbage Potato Stir Fry,48792,,,R,2019-01-30 22:45:32,2018-01-05 12:19:50,t
+,f,566.666666666667,"Whole Fancy Cashews, Kirkland Signature",70195,,,PF,2019-04-09 14:00:28,2019-04-09 13:58:31,t
+,f,18.0,"Continental Classic Cup a Soup, Chicken Noodle, Unileverer",78401,,,PF,2019-08-19 09:50:11,2019-08-19 09:26:57,t
+,f,255.36393123580896,Spinach Quiche,11753,,F,R,2019-05-23 06:20:02,2014-02-24 12:58:45,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,289.0,"BURGER KING, CHICKEN TENDERS",7740,21.0,F,I,2017-10-12 08:40:36,2012-07-20 03:11:55,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,37.0,"Tangerines, (mandarin oranges), canned, juice pack",3492,9.0,F,I,2017-10-12 08:37:33,2012-07-20 03:08:51,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,98.0363389370012,Plantain Fry in Ghee,37913,,,R,2017-10-12 08:56:37,2017-08-11 06:38:58,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,57.4182035794112,Beetroot Apple Carrot Ginger Lemon Honey Smoothie,23647,,,R,2017-10-12 08:49:45,2016-12-16 04:25:11,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,446.0,"Whey Protein, Chocolate Flavour, TSS",40760,,,I,2017-09-18 07:11:19,2017-09-18 07:09:24,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,461.538461538461,"Blueberry Cashew, Perfect Bar",46336,,,I,2017-11-23 14:51:36,2017-11-23 14:48:33,t
+,f,112.333160711203,Sahlab Drink,48402,,,R,2018-05-29 07:53:07,2017-12-28 13:24:01,t
+,f,377.777777777778,"100% Premium Whey Isolate Plus, Rich Chocolate,  MuscleTech",53985,,,I,2018-04-17 09:34:41,2018-04-17 09:30:31,t
+,f,90.0462656641604,Model Gandum,63806,,,R,2018-12-20 04:40:34,2018-11-05 13:58:47,t
+,f,370.0,"Broken Samba Wheat, Brahmins",65711,,,PF,2018-12-29 08:08:42,2018-12-29 08:06:49,t
+,f,455.790842872008,Granola Ladoo,82244,,,R,2019-10-25 12:00:09,2019-10-24 17:40:35,t
+,f,138.299158157549,Steak and Kidney Pie,85647,,,R,2019-12-11 07:10:06,2019-12-05 11:13:34,t
+,f,170.004659454125,Salmon Nishoku,85254,,,R,2020-02-07 02:20:04,2019-12-02 03:32:53,t
+,f,60.2733587059943,Pudhina Raita,14282,,,R,2020-04-17 09:30:04,2015-07-31 10:45:49,t
+,f,57.2687224669604,"Desi Natural Dahi, Fat Free, Derle Farms",82347,,,PF,2019-10-26 04:30:00,2019-10-26 04:21:05,t
+,f,268.570013018283,Kroket Kentang Isi Daging Babi,87419,,,R,2020-02-02 09:10:23,2020-01-06 02:23:32,t
+,f,92.91390814662627,Bak Kut Teh with Rice Noodles,94640,,,R,2020-04-03 09:10:05,2020-03-31 10:05:18,t
+,f,445.58111429741894,Nutella Cupcake,75704,,,R,2019-08-01 06:30:05,2019-07-10 14:39:14,t
+,f,109.29914406908,Gulai Kacang Panjang Ayam,87202,,,R,2020-02-01 07:10:11,2020-01-03 01:40:03,t
+,f,87.7984921123477,Nasi Putih dan Sup Tomyam Ayam,95205,,,R,2020-05-06 01:30:08,2020-04-08 04:44:56,t
+,f,109.62398220018,Dried Fish and Egg Curry,87077,,,R,2020-01-06 09:10:06,2020-01-01 19:12:55,t
+,f,49.3055089212423,Kuew Teow Hailam,65627,,,R,2020-01-29 05:40:04,2018-12-27 13:00:00,t
+,f,129.681861907565,Crab Fried Mee Hoon,76433,,,R,2020-03-16 06:30:16,2019-07-22 08:01:25,t
+,f,197.515151515152,Pan Fried Salmon Head Teriyaki,94945,,,R,2020-04-29 03:10:16,2020-04-04 04:49:58,t
+,f,226.484828057957,Roti Samosa,83901,,,R,2019-11-26 11:30:06,2019-11-18 09:57:15,t
+,f,141.097477764602,Chukandar Moong Dal Thoran,89046,,,R,2020-01-23 15:00:10,2020-01-22 08:39:07,t
+,f,0.0,"Shelcal-M, Torrent Pharma",66240,,,PF,2020-03-06 08:36:32,2019-01-09 07:12:46,t
+,f,97.8260209503568,Carrot rice,11943,,F,R,2020-04-28 07:30:02,2014-04-10 10:52:26,t
+,f,416.666666666667,"100% Natural  Whey Protein, Vanilla, Naturlich Organics",77743,,,PF,2019-08-07 06:52:41,2019-08-07 06:47:26,t
+,f,49.5278355148587,Bihun Tomyam Seafood,86697,,,R,2020-01-22 02:20:06,2019-12-20 04:48:18,t
+,f,67.877919180584,Shakpaita,15736,,,R,2020-03-07 05:40:03,2016-01-19 17:07:47,t
+,f,74.84333672431329,Guava Milkshake,17646,,,R,2020-04-30 07:10:03,2016-07-11 12:01:14,t
+,f,454.545454545455,"Biskuit Krim, Durian, Hatari",76658,,,PF,2019-07-25 05:39:43,2019-07-25 05:37:24,t
+,f,480.0,"Oreo Choco Creme, Cadbury Biscuits",25209,,,I,2020-02-20 07:39:07,2017-01-27 08:21:57,t
+,f,120.815309543225,Spinach Oats Dosa,54885,,,R,2020-05-21 08:35:37,2018-04-30 17:37:47,t
+,f,129.615406736032,Dry Loh Shu Fun,79249,,,R,2019-11-28 10:10:19,2019-09-06 06:23:58,t
+,f,40.0,"Birds Nest with White Fungus and Rock Sugar, New Moon",92373,,,PF,2020-03-01 04:42:23,2020-03-01 04:40:40,t
+,f,9.73684210526316,Rose Hip Tea,97226,,,R,2020-05-28 03:40:10,2020-05-26 08:37:32,t
+,f,406.0,"Full Stack 100% Whey Protein Powder, Choco Hazelenut, Redscience Nutrition",85201,,,PF,2019-12-01 11:22:16,2019-12-01 11:09:20,t
+,f,534.0,"Roundie Milk Chocolate, Cadbury",70859,,,PF,2019-04-23 08:36:01,2019-04-23 08:32:41,t
+,f,183.317,"Sugar Free Plum Jam, Hawthorne Hill Farm",79062,,,PF,2019-09-03 12:31:20,2019-09-03 12:27:41,t
+,f,235.775067750678,Jowar Bajra Roti,18947,,,R,2020-01-31 17:30:04,2016-08-11 03:09:21,t
+,f,84.2024001650692,Potato Carrot Masala,91426,,,R,2020-03-26 10:20:11,2020-02-15 08:43:32,t
+,f,133.151537910765,Cabbage Tomato Cheela,95909,,,R,2020-05-22 12:20:03,2020-04-24 10:51:53,t
+,f,440.0,Indocafe Cappucino,87518,,,PF,2020-01-27 09:06:53,2020-01-07 01:00:24,t
+,f,138.85448873199,Ekabarni,97220,,,R,2020-05-26 08:10:03,2020-05-26 06:29:50,t
+,f,498.0,Raw Pig Skin,97659,,,PF,2020-06-09 09:37:47,2020-06-09 09:35:53,t
+,f,99.1645750142613,Mango Coconut Pudding,57580,,,R,2020-06-16 13:10:02,2018-06-06 12:38:38,t
+,f,156.720755809298,Lempeng Cicah Kari,97994,,,R,2020-06-23 13:30:12,2020-06-18 17:05:07,t
+,f,378.0,"Nutri-Brex Gluten Free, Nutri-Brex",98267,,,PF,2020-06-26 06:44:05,2020-06-26 06:38:06,t
+,f,156.62318351616,Seafood Spaghetti Aglio Olio,98546,,,R,2020-07-10 06:00:04,2020-07-07 13:41:35,t
+,f,13.1138059701493,Oolong Tea with Honey and Lemon,98627,,,R,2020-07-23 22:30:11,2020-07-09 13:41:42,t
+,f,600.0,"Peanut Butter, Dark Chocolate, Fix & Fogg",99141,,,PF,2020-07-30 09:42:29,2020-07-30 08:59:20,t
+,f,63.0,"Soyfresh Flavoured Soya Milk, Mocha, Hershey's",99061,,,PF,2020-07-28 12:30:57,2020-07-27 16:03:59,t
+,f,387.0,"Milk Cake, Ananda",99746,,,PF,2020-08-14 15:56:58,2020-08-14 15:52:13,t
+,f,138.226699612268,Tariwala Mutton,99939,,,R,2020-08-22 04:50:03,2020-08-21 04:21:10,t
+,f,0.0,"Fericip XT Tablets, Cipla",100471,,,PF,2020-09-07 16:55:51,2020-09-07 16:54:12,t
+,f,426.666666666667,"Dairy and Egg Free Cookie, Double Chocolate, Sweets from The Earth",97513,,,PF,2020-06-04 06:49:01,2020-06-04 06:45:06,t
+,f,430.0,"Baked Bites Special Suji Rusk, Haldiram's",97515,,,PF,2020-06-04 08:40:53,2020-06-04 08:31:38,t
+,f,0.0,"Anofer SP Tablet, Sun Pharma",99904,,,PF,2020-08-19 13:13:49,2020-08-19 13:07:34,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,271.0,"Pork, fresh, variety meats and by-products, tongue, cooked, braised",3756,10.0,F,I,2017-10-12 08:37:44,2012-07-20 03:09:02,f
+,f,348.846123021439,Dhirde,16176,,,R,2018-08-21 02:11:09,2016-03-26 08:38:31,t
+,f,172.0,"Skin on, Bone in Chicken Breast",24813,,,I,2017-09-27 12:44:45,2017-01-18 11:42:06,t
+,f,116.56094921233,Chinta Chiguru Chicken,33831,,,R,2019-01-30 22:19:10,2017-06-07 11:54:43,t
+,f,136.789626591472,Roast Pumpkin Salad,25087,,,R,2019-01-30 22:03:36,2017-01-24 06:21:56,t
+,f,88.98103011399341,Capsicum Broccoli Couscous Salad,23812,,,R,2019-01-30 22:00:48,2016-12-19 13:54:09,t
+,f,207.307696506302,Veg Sandwich with Schezwan Sauce and Cheese,41979,,,R,2018-04-27 10:19:19,2017-09-28 07:40:47,t
+,f,36.541731199449295,Bottle Gourd in Coconut Yogurt Curry,45267,,,R,2019-11-27 10:10:03,2017-11-07 13:42:36,t
+,f,379.0,"GoodDiet High Protein Mixture, BigBasket",65328,,,PF,2018-12-19 08:01:00,2018-12-19 07:50:24,t
+,f,368.0,"Gluten Free Porridge Mix, Zero-G",67038,,,PF,2019-01-28 04:54:53,2019-01-28 04:49:57,t
+,f,55.009090909090894,Sharab al Kharroub,60139,,,R,2018-07-28 18:35:07,2018-07-24 07:22:01,t
+,f,142.599984614201,Whole Roast Duck with Hoisin Sauce,59408,,,R,2018-07-19 05:55:07,2018-07-07 07:29:15,t
+,f,211.523045507585,Banana Chutney,76083,,,R,2019-08-02 09:20:04,2019-07-17 06:40:00,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,542.0,"Cookies, shortbread, commercially prepared, pecan",6640,18.0,F,I,2017-10-12 08:39:35,2012-07-20 03:11:08,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,399.7,"Muesli, Patanjali",15607,,,I,2017-10-12 08:45:14,2015-12-23 14:34:42,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,221.0,Tuna In Olive Oil,18337,,,I,2017-10-12 08:46:51,2016-07-25 04:35:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,265.0,"POPEYES, Fried Chicken, Mild, Breast, meat and skin with breading",7921,21.0,F,I,2017-10-12 08:40:42,2012-07-20 03:12:04,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,165.66276107998,Vietnamese Crispy Fried Tofu,40468,,,R,2017-10-12 08:57:35,2017-09-14 06:52:48,t
+,f,130.046540394279,Mushroom Chicken Yellow Pepper and Broccoli Stir Fry,26190,,,R,2019-01-30 22:05:57,2017-02-13 05:29:41,t
+,f,177.527268030315,Cheese Ball Curry,37213,,,R,2019-01-30 22:24:56,2017-08-02 16:37:48,t
+,f,406.0,"Agua, Costa",51941,,,I,2018-03-06 03:26:28,2018-03-03 16:48:58,t
+,f,309.52380952381,"Farmhouse Hearty White Bread, Pepperidge Farm",52163,,,I,2018-03-07 11:45:53,2018-03-07 10:56:42,t
+,f,104.559049378426,Dalichi Koshimbir,55996,,,R,2019-01-30 22:54:17,2018-05-17 12:26:16,t
+,f,304.57244655582,Apam Gula Hangus,51383,,,R,2018-02-24 10:57:16,2018-02-23 06:50:09,t
+,f,138.247335374165,Ayam Nasu Palekko,60925,,,R,2018-08-11 14:54:07,2018-08-09 02:06:36,t
+,f,352.941176470588,"Sport Certified Grass Fed Whey, Chocolate, Garden of LIfe",71522,,,PF,2019-08-29 04:58:17,2019-05-04 08:42:52,t
+,f,34.0,"Mushrooms, shiitake, raw",4147,11.0,F,I,2017-09-27 13:38:25,2012-07-20 03:09:19,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,322.504801920768,Hyderabadi Parantha,9408,,F,R,2017-10-12 08:41:33,2012-10-03 15:02:37,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,85.0,"Alcoholic Beverage, wine, table, red, Barbera",5297,14.0,F,I,2017-10-12 08:38:45,2012-07-20 03:10:09,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,97.2874658973313,"Quaker oats porridge, strawberry with apple flavor",12556,,F,R,2017-10-12 08:43:39,2014-08-29 06:46:17,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,365.0,"Protein Powder, Vestige",19965,,,I,2017-10-12 08:47:44,2016-09-14 17:25:13,t
+,f,222.757108488655,Spinach Cheese Dosa,35177,,,R,2018-05-28 05:09:08,2017-06-30 08:46:10,t
+,f,338.366387452136,Eggless Black and White Forest Cake,37447,,,R,2019-01-30 21:14:17,2017-08-06 04:55:43,t
+,f,73.56663230017409,Tibetan Beef Noodle Soup,51053,,,R,2018-02-20 13:58:27,2018-02-18 04:38:01,t
+,f,112.0,"Tasty Delights Masala, Pav Bhaji Masala, MTR",55943,,,I,2018-05-16 13:53:07,2018-05-16 13:47:28,t
+,f,253.312540744926,Ragi Samosa,57933,,,R,2018-06-14 08:44:07,2018-06-12 11:31:53,t
+,f,371.84872243461,Sambal Kelapa,63042,,,R,2019-07-12 07:00:06,2018-10-13 08:04:36,t
+,f,240.506329113924,"Veggie Pizza,Pizza Nova",62209,,,RF,2018-09-15 18:01:17,2018-09-15 17:53:19,t
+,f,165.671641791045,"Supra Plus Tablet, Abbott",75128,,,PF,2019-07-02 05:01:45,2019-07-02 04:55:43,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,115.0,"Ostrich, outside leg, raw",2214,5.0,F,I,2017-10-12 08:36:39,2012-07-20 03:07:56,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,406.0,"Cereals ready-to-eat, POST, GREAT GRAINS Crunchy Pecan Cereal",8820,8.0,F,I,2017-10-12 08:41:15,2012-07-20 03:12:41,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,22.8646517739816,Moong Dal Water,18825,,,R,2017-10-12 08:47:07,2016-08-08 08:03:05,t
+,f,44.557664599386094,Rajgira Sabzi,14050,,,R,2019-02-25 13:00:03,2015-07-05 18:44:17,t
+,f,47.6556291390728,Choliya Mushroom Subzi,15982,,,R,2019-01-30 21:45:04,2016-02-25 09:22:01,t
+,f,77.4239177025289,Herbalife Mango Protein Shake With Milk,34999,,,R,2019-02-12 07:50:02,2017-06-24 15:10:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,396.585463571833,Jaggery Rava Laddu,30969,,,R,2017-10-12 08:53:43,2017-04-23 18:15:05,t
+,f,118.086317622728,Semi Brown Rice Pulao,42886,,,R,2019-01-30 22:34:15,2017-10-10 13:42:55,t
+,f,185.97037201699897,Millet Cheela with Ghee,55987,,,R,2018-05-18 23:40:07,2018-05-17 10:40:29,t
+,f,19.0,"Fizzy, Original, Vimto",61069,,,I,2018-08-11 13:09:35,2018-08-11 13:08:34,t
+,f,320.314418498578,Nariyal Petha Laddoo,57649,,,R,2020-01-05 10:10:04,2018-06-07 17:00:45,t
+,f,98.89982068111328,Baked Baby Corn Manchurian,59434,,,R,2019-01-30 22:59:40,2018-07-07 16:21:44,t
+,f,513.142857142857,"Butter Puff Veggie Crackers, Peek Freans",71654,,,PF,2019-05-07 12:54:56,2019-05-07 12:48:07,t
+,f,125.206353373589,Katwa Gosht,71778,,,R,2019-05-27 10:40:04,2019-05-09 07:08:00,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,900.0,"Oil, industrial, canola, high oleic",1852,4.0,F,I,2017-10-12 08:36:25,2012-07-20 03:07:41,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,260.0,"Pork, fresh, loin, country-style ribs, separable lean and fat, bone-in, cooked, broiled",3973,10.0,F,I,2017-10-12 08:37:53,2012-07-20 03:09:11,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,187.683726027397,Guloni,14924,,,R,2017-10-12 08:44:50,2015-10-12 14:06:12,t
+,f,740.0,"Cooking Butter, Amul",30253,,,I,2017-10-12 08:33:58,2017-04-13 16:51:51,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,185.819927106948,French Fried Bell Pepper Rings,30428,,,R,2017-10-12 08:53:24,2017-04-15 13:27:40,t
+,f,297.464285714286,Bread with Butter and Honey,33825,,,R,2018-07-10 12:21:06,2017-06-07 11:14:34,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,304.380991797727,Moong Dal Ladoo Sugar Free,42015,,,R,2017-10-12 08:58:13,2017-09-28 10:55:01,t
+,f,188.061210178321,Chickpea Flour Oat Bran Cheela,45581,,,R,2018-10-19 09:35:08,2017-11-13 09:16:32,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,201.881309345327,Low Fat Paneer Parantha without Oil,46360,,,R,2017-11-29 07:49:38,2017-11-24 05:37:36,t
+,f,125.786163522013,"Animal Flex Supplement, Orange, Universal Nutrition",56428,,,I,2018-05-23 16:47:06,2018-05-23 16:43:55,t
+,f,162.909538986399,Ayam Geprek Mozzarella,62532,,,R,2019-07-17 03:00:05,2018-10-03 11:02:37,t
+,f,145.502326830141,Grilled Roasted Vegetable Pizza Wrap,60573,,,R,2018-08-21 11:05:08,2018-08-02 05:33:21,t
+,f,232.558139534884,"Multigrain Oat Bread, Rudi's Organic Bakery",78691,,,PF,2019-08-27 12:03:41,2019-08-27 12:01:27,t
+,f,73.0,"Mangosteen, canned, syrup pack",3463,9.0,F,I,2017-09-27 13:38:07,2012-07-20 03:08:49,t
+,f,323.865969108122,Coconut Bun,17411,,,R,2019-01-30 21:00:03,2016-06-24 04:12:27,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,379.0,"Cereals ready-to-eat, Ralston Crispy Hexagons",3205,8.0,F,I,2017-10-12 08:37:22,2012-07-20 03:08:38,t
+,f,79.7027769879632,Palak Corn Curry,10780,,F,R,2019-01-30 21:30:20,2013-09-19 05:58:06,t
+,f,424.55351652153297,Rasam Vada,14254,,,R,2019-06-01 08:30:01,2015-07-25 07:45:50,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,80.9575363051851,Kishmish Badam Milk,25974,,,R,2017-10-12 08:51:07,2017-02-09 06:17:08,t
+,f,37.3,"Impact Whey Isolate, Myprotein with Water",37505,,,R,2018-07-05 14:21:06,2017-08-07 09:24:22,t
+,f,144.507843168324,Soya Chunk Methi Pulao,46462,,,R,2019-02-14 12:30:07,2017-11-25 09:29:17,t
+,f,119.664364342759,Kerang Masak Kicap,74146,,,R,2019-07-01 06:20:01,2019-06-18 03:41:13,t
+,f,213.102428387353,Cambodian Grilled Chicken,64221,,,R,2018-12-20 04:40:58,2018-11-14 05:21:51,t
+,f,82.7505070232104,Tutti-Frutti Sundae,55494,,,R,2018-05-14 06:20:33,2018-05-09 07:54:14,t
+,f,77.46783973678099,Mexican Chicken Chili,71473,,,R,2019-05-21 10:30:04,2019-05-03 07:04:43,t
+,f,66.9892380542402,Barley and Honey Roast Pumpkin Salad,75218,,,R,2019-07-29 08:50:07,2019-07-03 07:27:16,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,41.0,"Soup, cream of chicken, dry, mix, prepared with water",2572,6.0,F,I,2017-10-12 08:36:55,2012-07-20 03:08:11,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,215.0,"Beef, chuck, under blade center steak, boneless, Denver Cut, separable lean and fat, trimmed to 0"" fat, select, cooked, grilled",8128,13.0,F,I,2017-10-12 08:40:50,2012-07-20 03:12:12,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,165.0,"Fiery Grilled Rice Bowlz, KFC",35971,,,I,2017-07-19 07:55:09,2017-07-13 11:52:39,t
+,f,124.0,"Turkey ham, sliced, extra lean, prepackaged or deli-sliced",8769,7.0,F,I,2017-09-27 12:44:36,2012-07-20 03:12:39,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,205.0,"Beef, round, bottom round, steak, separable lean only, trimmed to 1/8"" fat, select, cooked, braised",8368,13.0,F,I,2017-10-12 08:40:58,2012-07-20 03:12:23,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,359.661624320752,Ragi Potato Pancake,38656,,,R,2017-10-12 08:56:55,2017-08-18 05:19:58,t
+,f,290.066434672572,Plain Paratha with Oil and Salt,27477,,,R,2018-09-12 03:04:07,2017-03-07 15:17:07,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,84.8056384180791,Banana and Dried Figs Milkshake,42317,,,R,2017-10-12 08:58:19,2017-10-04 07:53:46,t
+,f,136.1,"Chicken Salami Roll, Venky's",50204,,,I,2018-02-03 08:14:09,2018-02-03 08:12:34,t
+,f,80.0,"Oikos, Triple Zero, Blended Greek Yogurt, Strawberry, Dannon",52107,,,I,2018-03-06 11:23:42,2018-03-06 11:19:00,t
+,f,223.14891981315697,Tahu Goreng Bumbu Kuning,62742,,,R,2019-07-12 05:40:09,2018-10-08 12:21:12,t
+,f,34.7131199340568,Lebanese Rose Water,60147,,,R,2018-07-28 08:29:07,2018-07-24 08:58:52,t
+,f,470.0,"Multigrain Chips, Spicy Lemon, Too Yumm",68871,,,PF,2019-03-06 11:40:42,2019-03-06 11:37:10,t
+,f,497.0,"GoodDiet Biscotti, Almond, Bigbasket",72922,,,PF,2019-05-28 07:18:31,2019-05-28 07:14:56,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,384.0,Muscle Blaze Mass gainer,13416,,F,I,2017-09-27 13:40:36,2015-02-12 16:05:26,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,421.052631578947,Apricot Kernel,21834,,,I,2017-10-12 08:48:43,2016-10-29 06:38:32,t
+,f,65.0526315789474,Toned Milk with Dates,25987,,,R,2019-01-30 21:08:12,2017-02-09 07:01:40,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,326.0,"Bread, banana, prepared from recipe, made with margarine",6507,18.0,F,I,2017-10-12 08:39:29,2012-07-20 03:11:02,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,195.855147993953,Cabbage Onion Parantha,17216,,,R,2017-12-06 10:40:46,2016-06-15 07:38:15,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,37.0,"Ice Tea, Lemon, Lipton",29352,,,I,2017-07-27 08:06:12,2017-04-04 07:11:56,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,376.0,"Whey Protein, Sparkle",28774,,,I,2017-10-12 08:52:35,2017-03-27 18:47:54,t
+,f,283.185840707965,"Babu's Pocket Sandwiches, Paneer Tikka, Deep",49538,,,I,2018-01-20 18:28:47,2018-01-20 18:25:02,t
+,f,535.714285714286,"Kettle Cooked Potato Chips, Honey Chipotle, Lay's",53060,,,I,2018-03-29 11:38:42,2018-03-29 11:33:32,t
+,f,360.0,"Instant Multigrain Dosa, MTR",61072,,,I,2018-08-11 13:49:48,2018-08-11 13:44:13,t
+,f,78.188906908855,Best Khichdi,59146,,,R,2019-01-30 22:59:25,2018-07-04 01:57:15,t
+,f,268.655994340899,Red Bean Bread,63603,,,R,2018-12-03 03:36:09,2018-10-31 10:14:55,t
+,f,106.472192681575,Steamed Ginger Chicken,66368,,,R,2019-08-29 09:50:09,2019-01-11 11:20:36,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,23.0,"Cauliflower, cooked, boiled, drained, with salt",4536,11.0,F,I,2017-10-12 08:38:18,2012-07-20 03:09:35,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,198.0,"Beef, cured, corned beef, brisket, raw",4949,13.0,F,I,2017-10-12 08:38:33,2012-07-20 03:09:53,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,35.0,"Beans, snap, green, cooked, boiled, drained, with salt",4498,11.0,F,I,2017-10-12 08:38:17,2012-07-20 03:09:34,f
+,f,43.4727112676056,Beetroot Onion Salad,31123,,,R,2019-01-30 22:14:05,2017-04-25 09:11:10,t
+,f,98.6283152921921,Chicken Nihari,19098,,,R,2019-01-30 21:51:23,2016-08-20 12:14:25,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,128.942054109947,Turmeric and Onion Dosa,24837,,,R,2017-10-12 08:50:27,2017-01-19 06:51:44,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,43.031623210209695,Carrot Apple Zucchini Beetroot Cucumber Juice,33562,,,R,2017-10-12 08:54:56,2017-06-03 08:27:46,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,269.671140939597,Ham and Cheese Bagel,48304,,,R,2018-01-02 05:01:43,2017-12-27 12:36:00,t
+,f,338.0,"Sweet Fill Bun, Pineapple, Modern",60730,,,I,2018-08-04 10:59:52,2018-08-04 10:48:02,t
+,f,116.440124362224,Mexican Trio,59555,,,R,2018-07-18 09:07:08,2018-07-10 12:52:29,t
+,f,334.0,"Sweet Corn Chicken Soup, Knorr",52067,,,I,2018-03-06 05:06:57,2018-03-06 04:50:47,t
+,f,113.248180677541,Oriental Lamb with Black Bean Sauce,58829,,,R,2019-01-30 22:58:58,2018-06-29 12:18:16,t
+,f,225.0,Natural Yogurt. Farm Fresh,65385,,,PF,2018-12-20 07:41:50,2018-12-20 06:39:22,t
+,f,666.666666666667,"Rumput Laut Panggang, Mama Suka",74023,,,PF,2019-06-13 06:10:12,2019-06-13 06:06:22,t
+,f,100.536385554663,Squid Roast,20157,,,R,2019-01-30 21:53:26,2016-09-18 13:29:28,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,37.0,Amaranth species (koyakeerai),529,,F,I,2017-10-12 08:35:21,2012-07-20 03:06:50,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,217.0,"Veal, loin, separable lean and fat, cooked, roasted",6252,17.0,F,I,2017-10-12 08:39:21,2012-07-20 03:10:50,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,422.0,"Formulated bar, MARS SNACKFOOD US, SNICKERS MARATHON MULTIGRAIN CRUNCH BAR",8436,23.0,F,I,2017-10-12 08:41:01,2012-07-20 03:12:25,f
+,f,55.0223039449804,Potlakaya Perugu Pachadi,20141,,,R,2019-01-30 21:53:24,2016-09-18 07:56:47,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,22.238032480322495,Tea with Less Milk and Sugar with Ginger Cinnamon and Tulsi,33934,,,R,2017-10-12 08:55:07,2017-06-08 11:17:27,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,434.348672100973,Avocado Pesto,41142,,,R,2017-10-12 08:57:51,2017-09-21 15:34:39,t
+,f,365.030674846626,"100% Whey Pro Standard, Double Chocolate Deluxe, Procel",67497,,,PF,2019-02-11 09:36:19,2019-02-11 09:31:39,t
+,f,159.340742287546,Paneer Corn Dosa,52068,,,R,2018-03-07 05:37:17,2018-03-06 05:05:26,t
+,f,325.0,"Almond Ice Cream Tub, Magnum",49450,,,I,2018-01-19 16:51:17,2018-01-19 16:43:37,t
+,f,35.35,"Proanagen Tablet, Curatio",68125,,,PF,2019-02-20 07:04:07,2019-02-20 06:59:05,t
+,f,535.714285714286,"Tostitos Chips, Hint of Lemon, Fritolay",70747,,,PF,2019-04-20 07:51:45,2019-04-20 07:48:59,t
+,f,188.205402659714,Honey Dijon Pasta Salad,75147,,,R,2019-07-31 08:50:07,2019-07-02 07:34:57,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,131.0,"Beef, top sirloin, steak, separable lean only, trimmed to 1/8"" fat, all grades, raw",8386,13.0,F,I,2017-10-12 08:40:59,2012-07-20 03:12:23,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,269.0,"OSCAR MAYER, Pickle Pimiento Loaf (with chicken)",2813,7.0,F,I,2017-10-12 08:37:08,2012-07-20 03:08:21,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,494.0,"Candies, WHATCHAMACALLIT Candy Bar",7128,19.0,F,I,2017-10-12 08:40:06,2012-07-20 03:11:29,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,156.946308127268,Carrot Halwa Ice Cream,28054,,,R,2017-10-12 08:52:14,2017-03-16 20:32:29,t
+,f,86.4993532650874,Broccoli Pulav,14895,,,R,2019-01-30 21:40:59,2015-10-10 17:23:20,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,387.255764830136,"Rrunn, Recovery Drink, Coco Vanilla, Unived",40596,,,I,2017-09-15 12:34:15,2017-09-15 12:00:18,t
+,f,153.881033415519,Mushroom Gyoza,37349,,,R,2019-08-28 12:20:03,2017-08-04 06:17:32,t
+,f,113.106634798753,Lava Sushi Roll,42745,,,R,2019-01-30 21:16:12,2017-10-09 08:35:22,t
+,f,154.649234082525,Peas Chicken Pasta,48132,,,R,2019-01-30 22:44:26,2017-12-21 15:18:29,t
+,f,126.350860725758,"12""Grilled Chicken Fillet Sub, Mexican Grill Subs",59359,,,R,2018-07-12 09:42:08,2018-07-06 13:08:55,t
+,f,627.142857142857,"Egg White Powder, Myprotein",78321,,,PF,2019-08-17 06:58:53,2019-08-17 06:27:52,t
+,f,161.639573459716,Ranga Aloo r Rosher Puli Pithe,67888,,,R,2019-03-23 06:50:03,2019-02-16 10:13:49,t
+,f,68.9532374100719,Dakgaejang,70282,,,R,2019-05-07 10:50:03,2019-04-11 07:14:54,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,239.0,"Peaches, dried, sulfured, uncooked",3514,9.0,F,I,2017-10-12 08:37:34,2012-07-20 03:08:51,f
+,f,156.266944830784,Kancheepuram Idli,13041,,F,R,2019-05-18 09:10:02,2014-11-08 10:34:22,t
+,f,193.428515471994,Sole Fish Fry,22438,,,R,2018-10-13 03:04:08,2016-11-16 06:20:49,t
+,f,61.1822541966427,Plum Smoothie,35057,,,R,2018-09-15 11:16:07,2017-06-27 15:32:51,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,366.666666666667,"ISO 100 Hydrolysed Whey Protein, Birthday Cake, Dymatize",38374,,,I,2017-08-15 09:39:26,2017-08-15 09:37:20,t
+,f,2.8465001619864294,Cinnamon Ginger Lemon Green Tea,20900,,,R,2018-03-14 07:09:50,2016-10-04 05:48:21,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,86.48478656231478,Vietnamese Young Jackfruit Salad with Tofu,40261,,,R,2017-10-12 08:57:30,2017-09-11 11:55:42,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,121.252248728979,Shorshe Salmon Mach,41827,,,R,2017-10-12 08:58:08,2017-09-27 05:45:18,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,93.6751750882676,Bulletproof Coffee with Whipped Cream,47721,,,R,2017-12-19 05:29:17,2017-12-15 12:52:34,t
+,f,257.465702855907,Potato Piroshki,52958,,,R,2018-04-04 04:15:02,2018-03-28 09:23:23,t
+,f,146.59177474088,"Buttermilk & Millet Crackers, Cracked Black Pepper, Monsoon Harvest",58114,,,R,2018-06-29 06:36:07,2018-06-14 08:03:56,t
+,f,167.044878221384,Iskus ko Momo,62090,,,R,2018-10-14 02:20:07,2018-09-13 12:53:46,t
+,f,76.92307692307689,"Fermented Milk Drink, Yakult Danone",74269,,,PF,2019-06-20 03:32:45,2019-06-20 03:27:51,t
+,f,182.006696035242,Keto Sausage Spinach Omelette,81989,,,R,2019-11-06 17:50:05,2019-10-21 06:49:47,t
+,f,454.097752408134,Dry Fruit Burfi with Jaggery,87809,,,R,2020-01-10 08:10:05,2020-01-09 07:15:52,t
+,f,269.0,"Atta Burger Buns, Harvest Gold",85203,,,PF,2019-12-01 11:29:51,2019-12-01 11:23:29,t
+,f,392.790972992971,Phini,23847,,,R,2020-04-17 09:20:03,2016-12-20 08:20:20,t
+,f,404.0,"Whey Protein, Double Chocolate, Nzprotein",75469,,,PF,2019-07-06 07:03:10,2019-07-06 04:35:08,t
+,f,132.200577470348,Quinoa Lasagna,88689,,,R,2020-01-21 13:40:05,2020-01-18 15:55:25,t
+,f,95.53816915877181,Soya Chunk Methi Matar Sabji,47137,,,R,2020-03-11 06:00:11,2017-12-05 18:47:10,t
+,f,230.98742482230696,Dahi Paneer Kabab,61220,,,R,2020-05-09 07:20:02,2018-08-18 09:23:12,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,307.0,"Beef, rib eye roast, bone-in, lip-on, separable lean and fat, trimmed to 1/8"" fat, choice, cooked, roasted",8210,13.0,F,I,2017-10-12 08:40:52,2012-07-20 03:12:16,f
+,f,645.714285714286,Air Fried McCain Wedges,21971,,,R,2018-11-05 11:49:07,2016-11-02 10:39:09,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,22.546904063276695,Tea with Buffalo's Milk without Sugar,24971,,,R,2017-10-12 08:50:32,2017-01-21 06:20:20,t
+,f,42.3145161290323,Cappuccino Without Sugar,16905,,,R,2019-08-31 09:50:04,2016-05-23 07:13:49,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,393.939393939394,"Pro Gainer, Optimum nutrition",20598,,,I,2017-10-12 08:48:03,2016-09-28 11:42:12,t
+,f,251.618772734462,Sweet Milk Roll,24044,,,R,2019-11-14 03:20:17,2016-12-26 11:29:55,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,140.272321428571,Spinach Potato Sandwich without Butter,40691,,,R,2017-10-12 08:57:40,2017-09-16 16:24:47,t
+,f,200.7,"Original Mixed Grain Sandwich Bread, Vogel's",61789,,,PF,2018-09-05 14:31:49,2018-09-05 14:26:08,t
+,f,511.4,"Le Granola Bar, Apricot Nectar, Wallaby",51807,,,I,2018-03-02 06:47:56,2018-03-02 05:44:30,t
+,f,190.727579316956,Cheese Enchilada,55479,,,R,2018-05-15 07:31:11,2018-05-08 16:27:37,t
+,f,106.136273029347,Daging Paprik,63064,,,R,2018-11-06 05:48:07,2018-10-13 10:45:09,t
+,f,260.248779292035,Vegetable Pinwheel Sandwich,58153,,,R,2018-06-26 08:49:07,2018-06-14 13:25:32,t
+,f,454.0,"Protein Flapjack, Cocoa Oat, Trek",64424,,,PF,2018-11-22 08:54:48,2018-11-22 08:51:35,t
+,f,236.410256410256,"American Twister, KFC[SG]",80414,,,RF,2019-09-25 10:07:28,2019-09-25 08:59:33,t
+,f,223.649515396068,Aloo Cutlet Sandwich without Butter,88440,,,R,2020-01-17 12:30:06,2020-01-16 09:29:35,t
+,f,16.6666666666667,"Coconut Milk, Original,  Silk",78572,,,PF,2019-09-28 13:50:47,2019-08-21 05:18:28,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,495.0,"Candies, REESE's Fast Break, milk chocolate, peanut butter, soft nougats, candy bar",7388,19.0,F,I,2017-10-12 08:40:21,2012-07-20 03:11:40,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,234.347578347578,Groundnut Burelu,15786,,,R,2017-10-12 08:45:19,2016-01-25 10:03:55,t
+,f,473.0,"Elaichi Biscuits, Tiger",22640,,,I,2017-09-27 13:41:07,2016-11-21 09:45:59,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,156.186612576065,"Roasted Vegetable Harvest Bowl, Au Bon Pain",29245,,,I,2017-10-12 08:52:48,2017-04-03 04:01:06,t
+,f,162.924588802734,Whole Wheat Egg Roll,21669,,,R,2019-11-20 15:00:07,2016-10-24 11:29:15,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,358.9,"Rajgira Ladoo, Wagholikar",27090,,,I,2017-10-12 08:51:45,2017-03-03 07:50:40,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,28.0,"Snow Pear Drink, Yeo's",37553,,,I,2017-08-08 05:29:12,2017-08-08 05:26:13,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,357.156334231806,Masala Paara,45563,,,R,2017-11-16 06:42:03,2017-11-13 07:50:20,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,198.286358222117,Steak Pudding,45473,,,R,2017-11-20 05:04:03,2017-11-12 13:29:52,t
+,f,120.221314347486,Chicken Kalimiri Kebab,56644,,,R,2018-08-09 12:49:07,2018-05-25 22:23:12,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,538.698729582577,Chocolate Salami,44840,,,R,2017-11-04 08:47:27,2017-11-03 04:24:41,t
+,f,330.0,"Record Bar, Vanilla Cookie, QNT",50684,,,I,2018-02-14 16:59:23,2018-02-14 16:56:10,t
+,f,0.874493927125506,Ginger Garlic Water,77446,,,R,2019-09-04 08:20:04,2019-08-03 08:50:43,t
+,f,179.0,"Tuna, Flakes in Vegetable Oil, Marina",82610,,,PF,2019-10-30 16:01:44,2019-10-30 16:00:51,t
+,f,145.150779682712,Peas Appe,88905,,,R,2020-01-24 13:00:08,2020-01-21 10:10:40,t
+,f,487.0,"Happy Day Sandwich Cream Biscuit, Orange, Grofers",94449,,,PF,2020-03-28 09:44:44,2020-03-28 09:36:14,t
+,f,118.959167633519,Hariyali Beef,95359,,,R,2020-05-28 05:10:10,2020-04-10 07:14:06,t
+,f,115.721445221445,Mango Mastani,14258,,,R,2020-01-14 11:20:03,2015-07-25 09:40:02,t
+,f,163.423534088141,Bobbarlu Rotti,93348,,,R,2020-03-19 12:10:05,2020-03-17 05:34:28,t
+,f,174.468085106383,"Vanilla Mochi Ice Cream, Lotte",96838,,,PF,2020-05-12 10:49:39,2020-05-12 10:38:01,t
+,f,202.41250190655296,Fruit Cocktail Cake,76968,,,R,2019-08-07 11:40:05,2019-07-29 04:37:04,t
+,f,95.0435180943656,Ikan Cencaru Masak Halia,70825,,,R,2020-04-07 02:10:05,2019-04-22 07:59:51,t
+,f,141.006431565607,Chickpea Pasta with Vegetables,74914,,,R,2019-07-10 08:10:05,2019-06-27 16:03:23,t
+,f,178.39302261448,Palang Shaak Begun Bori Diye,88121,,,R,2020-01-16 05:40:11,2020-01-13 06:17:21,t
+,f,140.853371277795,Ragi Oats Idli,41303,,,R,2020-02-19 09:10:06,2017-09-23 08:25:54,t
+,f,467.0,"Low Carb Coconut Ladoo, Low Carb Delights",95153,,,PF,2020-04-07 11:40:37,2020-04-07 11:33:00,t
+,f,376.666666666667,"Iso Real Whey Protein, Unflavoured, HealthyHey",73952,,,PF,2019-06-12 08:30:00,2019-06-12 08:27:01,t
+,f,515.0,"Gardena Chocolate Wafer Biscuit, Loacker",86709,,,PF,2019-12-23 03:15:40,2019-12-23 03:12:46,t
+,f,100.995342929721,Banana Dark Chocolate Smoothie,30902,,,R,2020-02-26 17:30:04,2017-04-23 06:03:02,t
+,f,77.03828914743468,Gajar Mooli Koshimbir,95324,,,R,2020-04-14 12:40:05,2020-04-09 11:36:47,t
+,f,119.613418634635,Stir Fried Chinese Arrowhead,65832,,,R,2019-02-01 02:20:07,2019-01-01 09:13:31,t
+,f,564.4,"Diet Namkeen, Mixture, Bikano",88046,,,PF,2020-01-11 10:54:00,2020-01-11 10:52:06,t
+,f,78.19849157679569,Buta Dali Lau Tarkari,91311,,,R,2020-02-17 13:00:07,2020-02-13 08:07:15,t
+,f,46.6101694915254,"Milo's 100% Natural Lemonade, Milo's Tea Company",95237,,,PF,2020-04-08 08:21:45,2020-04-08 08:18:13,t
+,f,520.0,"Handcrafted-Style Chips, Sweet Ghost Pepper, Hardbite",83498,,,PF,2019-11-12 11:07:11,2019-11-12 10:57:23,t
+,f,135.84347250137,Potato and Vegetable Brown Bread Sandwich,90319,,,R,2020-02-06 05:10:15,2020-02-04 10:54:24,t
+,f,203.22519410359,Podi Uttapam,26236,,,R,2020-05-21 08:35:30,2017-02-13 12:27:47,t
+,f,183.33856324372,Black Chickpea and Oats Dosa,79931,,,R,2019-09-18 06:50:09,2019-09-18 04:36:00,t
+,f,171.069912609238,Spicy Abalone,91762,,,R,2020-03-26 10:30:13,2020-02-20 07:49:24,t
+,f,457.0,"Protein Chocolate, Women's Best",97243,,,PF,2020-05-27 01:15:49,2020-05-27 01:09:19,t
+,f,129.667670147849,Onigiri Honey Sriracha Chicken,85639,,,R,2020-01-09 04:50:09,2019-12-05 10:45:10,t
+,f,336.32,"Fresho Signature Dehydrated Candied Amla, Bigbasket",94252,,,PF,2020-03-26 08:35:56,2020-03-26 08:32:28,t
+,f,32.0,"Premium Milk Tea Drink, Nine Shine",81183,,,PF,2019-10-08 08:53:33,2019-10-08 08:52:09,t
+,f,367.164343649106,Ashtami Laddu,74757,,,R,2020-03-13 10:50:05,2019-06-26 05:56:52,t
+,f,72.11060384783539,Double Egg Fried Rice,69581,,,R,2019-04-11 14:10:04,2019-03-19 08:21:28,t
+,f,200.940358675545,Tori Karaage Don,85488,,,R,2020-01-17 13:00:12,2019-12-04 06:58:50,t
+,f,34.7600453814881,Mixed Vegetable Salad,14784,,,R,2020-03-17 13:10:06,2015-10-06 14:10:51,t
+,f,207.733721170921,Pizza Parantha,95123,,,R,2020-05-14 09:50:06,2020-04-07 07:17:31,t
+,f,210.526315789474,"Natural Concord Grape Spread, Welch's",96035,,,PF,2020-04-28 00:43:53,2020-04-28 00:34:47,t
+,f,23.7056661173786,Hasi Saaru,58286,,,R,2020-06-13 12:30:02,2018-06-17 07:07:17,t
+,f,93.86425642018547,Green Gram Pongal,98134,,,R,2020-06-23 07:30:08,2020-06-23 06:58:20,t
+,f,263.0,"Mini Samosa with Cheese Corn Filling, McCain",98340,,,PF,2020-06-30 23:07:50,2020-06-29 11:48:13,t
+,f,225.340101522843,Serunding Halia,68758,,,R,2020-07-14 02:10:05,2019-03-02 11:24:05,t
+,f,53.0,"Taufu Lembut, Lo Sam",98870,,,PF,2020-07-20 09:47:35,2020-07-20 09:35:37,t
+,f,400.0,"Kopi O, Sin Sing",98950,,,PF,2020-07-23 03:36:04,2020-07-23 03:34:15,t
+,f,484.892936940817,Coconut and Jam Cake,86899,,,R,2020-08-07 20:00:08,2019-12-28 04:22:13,t
+,f,59.8295344320298,Pig Stomach Bee Hoon Soup,99713,,,R,2020-08-17 02:40:06,2020-08-13 12:51:48,t
+,f,155.168835653478,Idli Siyali,100081,,,R,2020-08-25 15:20:03,2020-08-24 16:56:41,t
+,f,26.7,"Shikanji Nimbu Pani Fruit Drink Mix, Lime Flavour, Rasna",71006,,,PF,2020-09-01 15:37:05,2019-04-25 07:35:10,t
+,f,65.28,"Sugar Free Alphonso Mango Jam, K's Kitchen",83903,,,PF,2020-09-07 17:39:27,2019-11-18 10:21:46,t
+,f,85.3860618786628,Green Peas Potato Cauliflower Sabji,20584,,,R,2020-09-17 17:00:05,2016-09-28 10:55:21,t
+,f,96.6992366412214,Varutharacha Kuzhambu,99791,,,R,2020-09-29 16:00:07,2020-08-17 02:48:13,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,304.0,"Pie, chocolate creme, commercially prepared",6748,18.0,F,I,2017-10-12 08:39:39,2012-07-20 03:11:13,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,0.0,"BCAA, MyProtein",22157,,,I,2017-10-12 08:48:54,2016-11-08 10:21:03,t
+,f,285.360902255639,Sweet Potato Pakora,18219,,,R,2018-12-06 14:12:08,2016-07-22 04:58:19,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,441.666666666667,"Tiger Glucose Biscuits, Britannia",19961,,,I,2017-10-12 08:47:44,2016-09-14 16:49:58,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,192.0,"Beef, rib eye steak, boneless, lip-on, separable lean only, trimmed to 1/8"" fat, select, cooked, grilled",8170,13.0,F,I,2017-10-12 08:40:51,2012-07-20 03:12:14,f
+,f,87.8690467412491,Fadani Khichadi,14370,,,R,2019-01-30 21:38:41,2015-08-28 13:04:36,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,227.249547920434,Whole Wheat Cucumber Cheese Sandwich with Mayonnaise,23421,,,R,2017-10-12 08:49:38,2016-12-11 05:40:36,t
+,f,140.092160212604,Besan Idli,34656,,,R,2019-05-02 15:20:03,2017-06-17 13:30:57,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,387.096774193548,"Cereal, Golden Grahams",25563,,,I,2017-10-12 08:50:53,2017-02-02 11:34:06,t
+,f,140.315687418247,Vermicelli Biryani with Coconut Milk,21388,,,R,2019-01-30 21:55:59,2016-10-15 05:37:14,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,56.4232628778939,Noodles and Prawn Dumpling Soup,40152,,,R,2017-10-12 08:57:28,2017-09-09 08:51:10,t
+,f,381.0,"Mass Gainer Xtra, Chocolate, Health Vit Fitness",52586,,,I,2018-03-20 07:34:09,2018-03-20 07:21:46,t
+,f,45.9,"Slim 'n' Trim Double Toned Milk, Amul",52735,,,I,2018-03-23 16:53:20,2018-03-23 16:50:19,t
+,f,71.5993820846477,Szechuan Chicken Soup,54861,,,R,2018-05-02 05:57:13,2018-04-30 14:04:40,t
+,f,84.67479444286931,Chicken Dilruba,51009,,,R,2019-01-30 22:47:40,2018-02-17 12:55:21,t
+,f,269.60940554191,Misti Channar Bora,64534,,,R,2018-11-26 09:36:07,2018-11-26 03:35:04,t
+,f,385.714285714286,"Amino Collagen, Meiji",74730,,,PF,2019-06-25 16:49:58,2019-06-25 16:33:40,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,490.0,"Snacks, potato chips, barbecue-flavor",7019,23.0,F,I,2017-10-12 08:39:49,2012-07-20 03:11:24,t
+,f,92.9517921296683,Jowar Upma Without Oil,15471,,,R,2019-01-30 21:43:39,2015-12-11 04:58:53,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,62.0,"Babyfood, dinner, broccoli and chicken, junior",1555,3.0,F,I,2017-10-12 08:36:11,2012-07-20 03:07:28,f
+8fdcb55e965512dc1dde2ff4226ab7e8,f,82.99188647046499,Papaya Dry Fruit Makhana Milk,23444,,,R,2017-10-12 08:49:38,2016-12-12 02:06:01,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,118.605886396129,Capsicum Onion Chutney,26659,,,R,2017-10-12 08:51:31,2017-02-20 12:31:25,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,204.025299370984,Bread Palak Vada,24780,,,R,2017-10-12 08:50:25,2017-01-18 05:35:12,t
+8fdcb55e965512dc1dde2ff4226ab7e8,f,459.0,"Organic Chia Seeds, Myprotein",39779,,,I,2017-09-05 07:59:00,2017-09-05 07:55:08,t
+,f,333.333333333333,"Skin Collagen Beauty Booster Dietary Supplement, Herbalife",49806,,,I,2018-01-26 13:54:37,2018-01-26 13:47:16,t
+,f,298.329380764163,Dry Fruit Kalakand,58479,,,R,2018-06-29 14:43:06,2018-06-20 17:58:44,t
+,f,117.497661470157,Chicken Cauliflower Biryani,48410,,,R,2019-01-30 22:44:56,2017-12-28 15:20:53,t
+,f,283.530333021311,Roti Tape,71954,,,R,2019-06-12 14:30:03,2019-05-12 08:09:28,t
+,f,156.088720379147,Doi Diye Koi Macher Jhol,56296,,,R,2019-01-30 22:54:43,2018-05-22 14:49:29,t
+,f,132.743362831858,"Finest Yoghurt, Salted Caramel, Noosa",67322,,,PF,2019-02-08 03:50:59,2019-02-07 04:31:02,t

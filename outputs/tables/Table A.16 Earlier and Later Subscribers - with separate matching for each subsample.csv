@@ -1,0 +1,23 @@
+panel,row_label,Weight Loss (Kgs),Weight Loss Fraction,Weight Loss Goal (Kgs),Weight Loss Goal Fraction,Weekly No. of Food Logs,Weekly No. of Weight Logs
+Earlier Subscriber,AI + Human Coaches,"1.056
+(0.683)","0.013
+(0.008)","1.056
+(0.683)","0.093
+(0.062)","14.175***
+(4.998)","0.173**
+(0.083)"
+Earlier Subscriber,Baseline (Mean),0.275,0.003,0.275,-0.009,19.091,0.311
+Earlier Subscriber,Observations,113,113,113,113,113,113
+Earlier Subscriber,R-squared Adj.,0.051,0.067,0.051,0.094,0.071,0.004
+Earlier Subscriber,Time Fixed Effects,Yes,Yes,Yes,Yes,Yes,Yes
+Later Subscriber,AI + Human Coaches,"0.572
+(0.731)","0.009
+(0.009)","0.572
+(0.731)","0.055
+(0.082)","13.664**
+(6.448)","-0.069
+(0.179)"
+Later Subscriber,Baseline (Mean),0.297,0.003,0.297,-0.002,25.795,0.608
+Later Subscriber,Observations,114,114,114,114,114,114
+Later Subscriber,R-squared Adj.,0.148,0.15,0.148,0.106,0.038,-0.028
+Later Subscriber,Time Fixed Effects,Yes,Yes,Yes,Yes,Yes,Yes

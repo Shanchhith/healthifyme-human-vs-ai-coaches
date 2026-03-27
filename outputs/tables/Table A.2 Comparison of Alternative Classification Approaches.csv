@@ -1,0 +1,4 @@
+Classifier,Accuracy,AUC
+Random Forest,0.5851,0.5858
+Decision Tree,0.5957,0.5507
+Logistic Regression,0.6064,0.4338
